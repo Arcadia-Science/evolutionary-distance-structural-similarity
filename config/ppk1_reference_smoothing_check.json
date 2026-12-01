@@ -1,0 +1,14 @@
+{
+  "schema": "ppk1-reference-sampling/v1",
+  "seed": 20261013,
+  "repeats": 100,
+  "sample_sizes_excluding_fixed_reference": [1518, 1138, 759, 380, 152, 64, 32, 16, 8],
+  "bandwidth_fractions_of_full_distance_range": [0.15, 0.3, 0.5],
+  "primary_bandwidth_fraction": 0.3,
+  "grid_points": 240,
+  "distance_bins": 12,
+  "minimum_local_points": 3,
+  "method": "Local linear tricube kernel; fixed physical bandwidth across sample sizes; predict only with local observations on both sides of evaluation distance",
+  "interpretation": "Exploratory smoothing-scale comparison requested after inspecting the reference plots; 30% is a display choice, not a validated optimal bandwidth; no all-pairs or known-truth claim",
+  "display_draw": 0
+}

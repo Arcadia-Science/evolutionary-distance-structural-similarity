@@ -1,0 +1,19 @@
+key,value,description
+families,900.0,Independent target families
+between_error_families,531.0,Families with usable fits and omitted-pair errors
+matched_local_clean_rmse,0.00955361522826857,"Same eligible families; timings averaged within family, then families equally"
+matched_between_clean_rmse,0.07668137214259849,"Same eligible families; timings averaged within family, then families equally"
+matched_between_outside_fraction,0.9559766395929313,"Same eligible families; timings averaged within family, then families equally"
+multiple_fitted_groups_families,336.0,Families supplying >=2 usable group fits for at least one structural timing
+reference_families,300.0,"beta=0, h=3.9810717055, n=32, sequence distances"
+reference_between_error_families,163.0,Reference families with usable fits and omitted-pair errors
+reference_matched_local_clean_rmse,0.010819219149429873,"Same eligible reference families, each weighted equally; no averaging across beta or h"
+reference_matched_between_clean_rmse,0.1883616674360939,"Same eligible reference families, each weighted equally; no averaging across beta or h"
+reference_matched_between_outside_fraction,0.9650657910278482,"Same eligible reference families, each weighted equally; no averaging across beta or h"
+reference_multiple_fitted_groups_families,145.0,Reference families supplying at least two usable group fits
+additional_disconnection_min,0.0,Condition/sample-size means; fraction of surviving pairs
+additional_disconnection_max,0.1331071428571428,Condition/sample-size means; fraction of surviving pairs
+initial_sampling_loss_min,-0.1749999999999999,"Across all depth/beta/timing conditions, n=8"
+initial_sampling_loss_max,0.6799999999999998,"Across all depth/beta/timing conditions, n=8"
+grouped_eight_draws_below_three_pairs,1494.0,Count among 20 draws per family; counted once across timings/predictors
+other_unfitted_records,0.0,Fit records with >=3 pairs that were not fitted; includes all repeated timings/predictors

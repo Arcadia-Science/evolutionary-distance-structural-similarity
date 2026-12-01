@@ -1,0 +1,148 @@
+{
+  "figures": [
+    {
+      "number": "1",
+      "id": "recovery_targets",
+      "generator": "scripts/report_recovery_targets.py",
+      "publication_label": "INTROFIG",
+      "formats": [
+        "svg",
+        "pdf",
+        "png"
+      ]
+    },
+    {
+      "number": "2",
+      "id": "distance_identity",
+      "generator": "scripts/distance_identity_lookup.py",
+      "publication_label": "SEQIDENTITY",
+      "formats": [
+        "svg",
+        "pdf",
+        "png"
+      ]
+    },
+    {
+      "number": "3",
+      "id": "dense_recovery",
+      "generator": "scripts/report_paired_recovery.py",
+      "publication_label": "RECOVERY",
+      "formats": [
+        "svg",
+        "pdf",
+        "png"
+      ]
+    },
+    {
+      "number": "4",
+      "id": "curve_comparison",
+      "generator": "scripts/figure_curve_data.py + scripts/figure_templates/curve-comparison.html",
+      "publication_label": "INTERACTIVEHEAT",
+      "formats": [
+        "html"
+      ]
+    },
+    {
+      "number": "5",
+      "id": "six_trees",
+      "generator": "scripts/report_tree_panel.py",
+      "publication_label": "TREEEXAMPLES",
+      "formats": [
+        "svg",
+        "pdf",
+        "png"
+      ]
+    },
+    {
+      "number": "6",
+      "id": "topology_slope",
+      "generator": "scripts/report_topology_interactive.py",
+      "publication_label": "BETAHEATMAPS",
+      "formats": [
+        "svg",
+        "pdf",
+        "png",
+        "html"
+      ],
+      "views": [
+        "whole_curve",
+        "target_difference"
+      ]
+    },
+    {
+      "number": "7",
+      "id": "beta_contrast",
+      "generator": "scripts/report_beta_contrast.py",
+      "publication_label": "BETARECOVERY",
+      "formats": [
+        "svg",
+        "pdf",
+        "png"
+      ]
+    },
+    {
+      "number": "8",
+      "id": "raw_grouping",
+      "generator": "scripts/report_grouping_figures.py",
+      "publication_label": "GROUPINGS",
+      "formats": [
+        "svg",
+        "pdf",
+        "png"
+      ]
+    },
+    {
+      "number": "9",
+      "id": "separate_group_examples",
+      "generator": "scripts/report_separate_group_recovery.py",
+      "publication_label": "GROUPFITS",
+      "formats": [
+        "svg",
+        "pdf",
+        "png"
+      ]
+    },
+    {
+      "number": "10",
+      "id": "sampling_recovery",
+      "generator": "scripts/report_combined_sampling_recovery.py",
+      "publication_label": "SUBSAMPLING",
+      "formats": [
+        "svg",
+        "pdf",
+        "png"
+      ]
+    },
+    {
+      "number": "11",
+      "id": "ppk_explorer",
+      "generator": "scripts/ppk1_curve_explorer.py + scripts/export_interactive_figures.py",
+      "publication_label": "EMPIRICALCURVES",
+      "formats": [
+        "html"
+      ]
+    },
+    {
+      "number": "12",
+      "id": "ppk_recovery",
+      "generator": "scripts/ppk1_empirical_sampling.py",
+      "publication_label": "EMPIRICALRECOVERY",
+      "formats": [
+        "svg",
+        "pdf",
+        "png"
+      ]
+    },
+    {
+      "number": "S1",
+      "id": "noise_sensitivity",
+      "generator": "scripts/report_noise_sensitivity.py",
+      "publication_label": "NOISE",
+      "formats": [
+        "svg",
+        "pdf",
+        "png"
+      ]
+    }
+  ]
+}

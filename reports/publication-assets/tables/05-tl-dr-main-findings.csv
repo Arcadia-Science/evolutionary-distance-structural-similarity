@@ -1,0 +1,9 @@
+Experiment,What we tested,Main finding,Figures and results
+1. What can we recover—and when?,,,
+Recovering the structural relationship,Compare initial-rate and whole-curve recovery for the same families using true or sequence-estimated evolutionary distances.,Initial-rate recovery is more frequent under our criteria. Sequence-estimated distances reduce average recovery by 17.4 percentage points for initial rate and 20.3 for the whole curve in the β = 0 grid.,"Figure 3 C/F (distance inputs), G/H (recovery targets); Figure 4"
+2. Why does the arrangement of relatives matter?,,,
+Different arrangements of relatives,Compare families with the same size and mean evolutionary distance across tree-generation regimes.,The distribution of comparisons matters. More uneven regimes support initial-rate recovery across more conditions; family size and mean divergence alone do not describe the evidence.,Figure 5 A/B; Figure 6
+3. What does sequence grouping hide?,,,
+Sequence-based grouping,Measure retained homolog comparisons and fit the structural relationship within separate sequence groups.,Grouping excludes informative comparisons. A close fit within a group need not recover the shared generating curve.,Figure 8 ; Figure 9
+4. How do sampling and grouping affect recovery?,,,
+Nested sampling and recovery,"Sample 8–32 proteins, compare all surviving pairs with within-group pairs, and fit groups separately.","Direct removal dominates pair losses. Sampling and grouping each reduce average recovery: sequence-based whole-curve recovery changes from 49.6% with all 32 proteins to 37.6% with eight, then 27.1% using pooled within-group pairs.",Figure 10

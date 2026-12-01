@@ -1,0 +1,14 @@
+Symbol or term,Meaning,Main-grid value or role
+d; estimated distance d̂,True distance between one protein pair; its estimate from sequence identity.,d is the sum of branch lengths joining the pair.
+D,Mean pairwise evolutionary distance: the average path length connecting all pairs of proteins through the tree (patristic distance).,16 values from 0.03 to 120 substitutions/site.
+q,Sequence identity: matching aligned positions divided by sequence length.,A fraction from 0 to 1; often displayed as a percentage.
+T,Assigned pairwise TM-score.,Clean expectation declines from 1 towards 0.4.
+A,Total expected TM-score decline from 1.,Generating value 0.6; estimated during fitting. The lower limit is 1 − A.
+h,Halfway distance of the generating curve: where its clean expected TM-score reaches 0.7 (A = 0.6).,16 values from 0.1 to 100 substitutions/site; h = ln(2)/k.
+k,Rate parameter controlling how quickly the exponential curve declines.,"k = ln(2)/h, in inverse substitutions/site. It is not itself the initial slope."
+c,Magnitude of the initial TM-score decline per unit evolutionary distance.,c = Ak; the signed initial slope is −c.
+β (beta),Parameter controlling branching patterns in the tree generator.,"−1.9, −1.5, −0.75, 0, 2 and 10; each generates a distribution of trees."
+σ (sigma),Standard deviation of the added measurement noise.,"0.02 TM-score units, before clipping scores to [0, 1]."
+Family size; sequence length,Number of sampled proteins; number of aligned amino-acid positions.,32 proteins and 300 positions; 496 distinct protein pairs.
+Structural spread; variation budget,Variance of assigned TM-scores; the division of that variance among categories of pairs.,Amounts use TM-score squared units. Shares use the original family variance as denominator.
+Recovery frequency,"For family-level fits, the fraction meeting the stated parameter-error criterion. Separate-group analyses instead average the fraction of successful groups within each family, with equal or protein-count weights.","Usually within 25% of truth. In a 50-family heatmap cell, 80% recovery means 40 successful families; this denominator does not apply to separate-group summaries."

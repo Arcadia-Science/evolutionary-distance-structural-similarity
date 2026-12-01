@@ -1,0 +1,101 @@
+{
+  "schema": "ppk1-input-audit/v1",
+  "publication": "https://thestacks.org/publications/result-ppk1-homology",
+  "zenodo_record": "https://zenodo.org/records/8378182",
+  "code_commit": "48e1d904adb0190b766bc2e7e5f2390143749c38",
+  "local_source_directory": "data/experimental/ppk1/source",
+  "reference_accession": "A0A369XMZ4",
+  "outgroup_accession": "Q9KZV6",
+  "files": [
+    {
+      "filename": "2023-08-14-ppk1-pseud-reps-modf.aln",
+      "url": "https://zenodo.org/api/records/8378182/files/2023-08-14-ppk1-pseud-reps-modf.aln/content",
+      "bytes": 7863934,
+      "archive_checksum": "md5:b94a147a3d87626536fef662717a9434",
+      "sha256": "d99aab0e95399adfb932b6289c0f705946b6eb02a7fb1bb53567612f22877daa"
+    },
+    {
+      "filename": "2023-08-14-ppk1-pseud-reps-modf.fasta",
+      "url": "https://zenodo.org/api/records/8378182/files/2023-08-14-ppk1-pseud-reps-modf.fasta/content",
+      "bytes": 1111722,
+      "archive_checksum": "md5:3bf03ced3ec99ee8b5524e84765457dc",
+      "sha256": "34d167a88d241da9d5ed12a67b01f5bd7d0af601818b3b238b942ae45595a140"
+    },
+    {
+      "filename": "2023-08-14-ppk1-pseud-reps-modf.tre",
+      "url": "https://zenodo.org/api/records/8378182/files/2023-08-14-ppk1-pseud-reps-modf.tre/content",
+      "bytes": 63246,
+      "archive_checksum": "md5:0bdc9a5f2481de80b45162e69b4e8606",
+      "sha256": "846fbb18584835e2bc8bab933c3b35f241f4195a34f1ef5f383877c3713d976a"
+    },
+    {
+      "filename": "A0A369XMZ4_CAP_ppk1_sequences_search.m8",
+      "url": "https://zenodo.org/api/records/8378182/files/A0A369XMZ4_CAP_ppk1_sequences_search.m8/content",
+      "bytes": 1840630,
+      "archive_checksum": "md5:73701464ec273ceb594a24c57cedda65",
+      "sha256": "b4f8cd62fa92dca90702bec7ca29baccefa64e1989fedb937746fdc9ac348041"
+    },
+    {
+      "filename": "A0A369XMZ4_CAP_ppk1_structures_search.m8",
+      "url": "https://zenodo.org/api/records/8378182/files/A0A369XMZ4_CAP_ppk1_structures_search.m8/content",
+      "bytes": 2907366,
+      "archive_checksum": "md5:b2b5402672189f3116c033a55a7d5d10",
+      "sha256": "7a3fe293cca53adda1f56259fc86bd88061e50ddfec9811b5aa13da1fe366311"
+    },
+    {
+      "filename": "README.md",
+      "url": "https://raw.githubusercontent.com/Arcadia-Science/2023-polyphosphate/48e1d904adb0190b766bc2e7e5f2390143749c38/README.md",
+      "bytes": 12141,
+      "sha256": "2f238b9fd059137559705b73f96eca951a06f68186163170ee91e155a69283b1"
+    },
+    {
+      "filename": "all-filtered-ppk1-accessions.tsv",
+      "url": "https://zenodo.org/api/records/8378182/files/all-filtered-ppk1-accessions.tsv/content",
+      "bytes": 10500550,
+      "archive_checksum": "md5:7d6be98fa9f668b9daf68586c599fb74",
+      "sha256": "3e3437bb5c81504e0e6bf3caad032170afb0ab86ee82bd364d54c388eb827ab0"
+    },
+    {
+      "filename": "main.nf",
+      "url": "https://raw.githubusercontent.com/Arcadia-Science/2023-polyphosphate/48e1d904adb0190b766bc2e7e5f2390143749c38/main.nf",
+      "bytes": 3505,
+      "sha256": "7a768017bb6a56abef442f38df78cf42ba5f235140fe2b477ab3efd549ed74c1"
+    },
+    {
+      "filename": "phylo-comps.R",
+      "url": "https://raw.githubusercontent.com/Arcadia-Science/2023-polyphosphate/48e1d904adb0190b766bc2e7e5f2390143749c38/scripts/phylo-comps.R",
+      "bytes": 7108,
+      "sha256": "65e7d45e29695c38a937d0d72852f16039284187756bdae373ce1d40ff5f9074"
+    },
+    {
+      "filename": "phylo-distance-comps.html",
+      "url": "https://raw.githubusercontent.com/Arcadia-Science/2023-polyphosphate/48e1d904adb0190b766bc2e7e5f2390143749c38/figs/phylo-distance-comps.html",
+      "bytes": 4301150,
+      "sha256": "11e8ccb822ccb2279bf1f19443d856c057c05385147cc259024619f1432eb4fa"
+    },
+    {
+      "filename": "ppk1-seq-vs-structure-comps.R",
+      "url": "https://raw.githubusercontent.com/Arcadia-Science/2023-polyphosphate/48e1d904adb0190b766bc2e7e5f2390143749c38/scripts/ppk1-seq-vs-structure-comps.R",
+      "bytes": 8711,
+      "sha256": "a76a029d9e5400048171a61ea6573227526386b3a75c7e03e965efae0ff090eb"
+    },
+    {
+      "filename": "struclusters_features.tsv",
+      "url": "https://zenodo.org/api/records/8378182/files/struclusters_features.tsv/content",
+      "bytes": 432927,
+      "archive_checksum": "md5:bf54aa985c43cb5624dd25954106cd45",
+      "sha256": "46ac898ee5ef573b9d30dc6af0815fdc274055603bfafd86c6e070ba97dea54e"
+    }
+  ],
+  "deferred_inputs": [
+    {
+      "filename": "ppk1_structures.tar.gz",
+      "reason": "Not needed for the data audit; required before all-pairs structure comparisons",
+      "size": 2952996978,
+      "checksum": "md5:4647d7298a18841e881c177eb277e53a",
+      "links": {
+        "self": "https://zenodo.org/api/records/8378182/files/ppk1_structures.tar.gz/content"
+      }
+    }
+  ]
+}

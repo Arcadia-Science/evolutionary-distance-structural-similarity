@@ -1,0 +1,33 @@
+# Historical Python/NumPy dependency closure, osx-64 only.
+# Install with conda create --prefix PATH --file publication/conda-replay-osx-64.lock
+# Then install requirements-analysis.txt; see numerical-reproducibility.md.
+@EXPLICIT
+https://conda.anaconda.org/conda-forge/osx-64/_openmp_mutex-4.5-7_kmp_llvm.conda#30006902a9274de8abdad5a9f02ef7c8bb3d69a503486af0c1faee30b023e5b7
+https://repo.anaconda.com/pkgs/main/osx-64/bzip2-1.0.8-h6c40b1e_6.conda#80bd9cac4f086056b4d2b8720fcfdc1dd8354be9f93b4aef1a853cdbc987e9bf
+https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2025.11.12-hbd8a1cb_0.conda#b986ba796d42c9d3265602bc038f6f5264095702dd546c14bc684e60c385e773
+https://conda.anaconda.org/conda-forge/osx-64/libblas-3.11.0-5_he492b99_openblas.conda#4754de83feafa6c0b41385f8dab1b13f13476232e16f524564a340871a9fc3bc
+https://conda.anaconda.org/conda-forge/osx-64/libcblas-3.11.0-5_h9b27e0a_openblas.conda#8077c29ea720bd152be6e6859a3765228cde51301fe62a3b3f505b377c2cb48c
+https://repo.anaconda.com/pkgs/main/osx-64/libcxx-19.1.7-haebbb44_3.conda#d4937ea687b9a81d425034979a2da813b85aa5740ed13d15919851b4c3657d9f
+https://conda.anaconda.org/conda-forge/osx-64/libexpat-2.7.1-h21dd04a_0.conda#689862313571b62ee77ee01729dc093f2bf25a2f99415fcfe51d3a6cd31cce7b
+https://conda.anaconda.org/conda-forge/osx-64/libffi-3.5.2-h750e83c_0.conda#277dc89950f5d97f1683f26e362d6dca3c2efa16cb2f6fdb73d109effa1cd3d0
+https://conda.anaconda.org/conda-forge/osx-64/libgcc-15.2.0-h08519bb_15.conda#e04b115ae32f8cbf95905971856ff557b296511735f4e1587b88abf519ff6fb8
+https://conda.anaconda.org/conda-forge/osx-64/libgfortran-15.2.0-h7e5c614_15.conda#7bb4d51348e8f7c1a565df95f4fc2a2021229d42300aab8366eda0ea1af90587
+https://conda.anaconda.org/conda-forge/osx-64/libgfortran5-15.2.0-hd16e46c_15.conda#456385a7d3357d5fdfc8e11bf18dcdf71753c4016c440f92a2486057524dd59a
+https://conda.anaconda.org/conda-forge/osx-64/liblapack-3.11.0-5_h859234e_openblas.conda#2c915fe2b3d806d4b82776c882ba66ba3e095e9e2c41cc5c3375bffec6bddfdc
+https://conda.anaconda.org/conda-forge/osx-64/liblzma-5.8.1-hd471939_2.conda#7e22fd1bdb8bf4c2be93de2d4e718db5c548aa082af47a7430eb23192de6bb36
+https://repo.anaconda.com/pkgs/main/osx-64/libmpdec-4.0.0-h46256e1_0.conda#f9c3a6e933fad1f59712f684c1b752db38181b5a3eed6dd707693660c348de14
+https://conda.anaconda.org/conda-forge/osx-64/libopenblas-0.3.30-openmp_h6006d49_4.conda#ba642353f7f41ab2d2eb6410fbe522238f0f4483bcd07df30b3222b4454ee7cd
+https://conda.anaconda.org/conda-forge/osx-64/libsqlite-3.50.4-h39a8b3b_0.conda#466366b094c3eb4b1d77320530cbf5400e7a10ab33e4824c200147488eebf7a6
+https://conda.anaconda.org/conda-forge/osx-64/libzlib-1.3.1-hd23fc13_2.conda#8412f96504fc5993a63edf1e211d042a1fd5b1d51dedec755d2058948fcced09
+https://conda.anaconda.org/conda-forge/osx-64/llvm-openmp-19.1.7-ha54dae1_1.conda#ab245baebdda9f5078910622b5955faa7e291beb83b3aec2ad781eff57874a9e
+https://repo.anaconda.com/pkgs/main/osx-64/ncurses-6.5-h923df54_0.conda#64e55c28362595e21e6ed3953ee8d79f28e25d390e4604fea6f932605946936b
+https://conda.anaconda.org/conda-forge/osx-64/numpy-2.3.5-py313ha99c057_0.conda#5108a3c412d315a89928eae7e4bc75a6d5943822520715e46cb90bf24d44db26
+https://conda.anaconda.org/conda-forge/osx-64/openssl-3.6.0-h230baf5_0.conda#36fe9fb316be22fcfb46d5fa3e2e85eec5ef84f908b7745f68f768917235b2d5
+https://repo.anaconda.com/pkgs/main/noarch/pip-25.1-pyhc872135_2.conda#dc705c852ed94395f0b75cf65aa0f230adfb74cda46c9daca6df94fca0b90bb7
+https://conda.anaconda.org/conda-forge/osx-64/python-3.13.2-h534c281_101_cp313.conda#19abb6ba8a1af6985934a48f05fccd29ecc54926febdb8b3803f30134c518b34
+https://repo.anaconda.com/pkgs/main/osx-64/python_abi-3.13-0_cp313.conda#4a78f1cfe4b6ad26ae151d5f7619c5f1fb504daea498b6706c01610853337110
+https://repo.anaconda.com/pkgs/main/osx-64/readline-8.3-h49f2429_0.conda#7676f1fc83e0a1f35667f07a6d5903a739ca3f718b979171172344935836e616
+https://repo.anaconda.com/pkgs/main/osx-64/setuptools-78.1.1-py313hecd8cb5_0.conda#f713f171ef50ad8da299614d2b5217091cb9e1269031252355f40f679e4db988
+https://conda.anaconda.org/conda-forge/osx-64/tk-8.6.13-hf689a15_2.conda#b24468006a96b71a5f4372205ea7ec4b399b0f2a543541e86f883de54cd623fc
+https://repo.anaconda.com/pkgs/main/noarch/tzdata-2025b-h04d1e81_0.conda#3c9fefdfb2335e8641642e964cfaf20513d40ec709ab559b47b52d99b2e46fea
+https://repo.anaconda.com/pkgs/main/osx-64/wheel-0.45.1-py313hecd8cb5_0.conda#92ebe8434e20a1e9dc3127819800d0ed84192c97118b7748e991f77ebf671473

@@ -1,0 +1,6 @@
+Analysis,Independent families,Reused observations
+Dense recovery and distance spread,"50 per β–distance combination; 4,800 total (800 at β = 0).",Trees and sequences reused across 16 structural timings; distance inputs and recovery targets score paired observations. Distance spread counts each family once.
+Focal-family grouping and subsampling,"50 per β–distance combination; 900 total, separate from the dense grid.","Three structural timings and 20 nested draws per family. All-pair, pooled and separate-group fits reuse the same observations."
+Removal and search controls,Removal checks use all 900 focal families; search reruns use five per condition (90 total).,Removal choices share families. Eight- and 32-protein searches reuse each selected family.
+Sequence-length controls,150 per evolutionary condition.,"Trees and structural observations shared across 100, 300 and 1,000 positions."
+Interval calibration,50 at each of three distances.,Bias-correction checks split these into two 25-family folds.

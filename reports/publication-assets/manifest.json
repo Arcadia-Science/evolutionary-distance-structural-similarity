@@ -1,0 +1,506 @@
+{
+  "version": 1,
+  "figures": [
+    {
+      "width_css_px": 1000.0,
+      "height_css_px": 1180.0,
+      "id": "recovery_targets",
+      "number": "1",
+      "files": [
+        {
+          "path": "figures/INTROFIG.svg",
+          "sha256": "a6c85cd23ba75dc6962659c2718d27c124e7fa5984cab8feac6cdef223e7fb4d"
+        },
+        {
+          "path": "figures/INTROFIG.pdf",
+          "sha256": "4381b3f8f7991e1c7426fe429e273435b9fa46068283249e1c3241bdec34d7ec"
+        },
+        {
+          "path": "figures/INTROFIG.png",
+          "sha256": "609e319771a8b0168c132872125cfc37ed5b2d776ca7f453fa77bb6f43c97ba5"
+        }
+      ],
+      "publication_label": "INTROFIG"
+    },
+    {
+      "width_css_px": 1000.0,
+      "height_css_px": 500.0,
+      "id": "distance_identity",
+      "number": "2",
+      "files": [
+        {
+          "path": "figures/SEQIDENTITY.svg",
+          "sha256": "2e4491e50096388f77268125dbcabdcc48c07e533fd275bf555aacb37be2d556"
+        },
+        {
+          "path": "figures/SEQIDENTITY.pdf",
+          "sha256": "9bc77991f65709d08ee04797c9d94aa52d9dfc211c8d4c0b78b9478035299b66"
+        },
+        {
+          "path": "figures/SEQIDENTITY.png",
+          "sha256": "e05d34b940c427ee997be13b6a7747277fa4b9dd9458ba3330f74149ab58ec81"
+        }
+      ],
+      "publication_label": "SEQIDENTITY"
+    },
+    {
+      "width_css_px": 1000.0,
+      "height_css_px": 1180.0,
+      "id": "dense_recovery",
+      "number": "3",
+      "files": [
+        {
+          "path": "figures/RECOVERY.svg",
+          "sha256": "3c00ec5534d336ec41c30a1ddc95463c2709ce5ecc9ecba2aa218df5da4a73b7"
+        },
+        {
+          "path": "figures/RECOVERY.pdf",
+          "sha256": "b8b5040abcd9cd103ec4a5c793049d78bde945625e60f5da018e3ef74704bf2c"
+        },
+        {
+          "path": "figures/RECOVERY.png",
+          "sha256": "3133cdd351d974b9402c0b46d70117182de79f68316899d874b8a13ebfd89ab5"
+        }
+      ],
+      "publication_label": "RECOVERY"
+    },
+    {
+      "id": "curve_comparison",
+      "number": "4",
+      "files": [
+        {
+          "path": "figures/INTERACTIVEHEAT.html",
+          "sha256": "2b7c5bfcc3812d7fc53468dd155ccfeebfcf0ddfb8275a66beea5d37c2058f10"
+        }
+      ],
+      "format": "interactive HTML",
+      "publication_label": "INTERACTIVEHEAT"
+    },
+    {
+      "width_css_px": 1000,
+      "height_css_px": 850,
+      "id": "six_trees",
+      "number": "5",
+      "files": [
+        {
+          "path": "figures/TREEEXAMPLES.svg",
+          "sha256": "12922ebc30e9d3e6daa3e998fbf62f28ef974f5b198bf8b1693cfbe465e23810"
+        },
+        {
+          "path": "figures/TREEEXAMPLES.pdf",
+          "sha256": "9cc69013dd8949928629c135916ea167cffc0171d4907a13518cc19b671ac34b"
+        },
+        {
+          "path": "figures/TREEEXAMPLES.png",
+          "sha256": "530b5ffdca8047c598058bbb4895bc64d32449010571de41f666a3a97e357330"
+        }
+      ],
+      "publication_label": "TREEEXAMPLES"
+    },
+    {
+      "width_css_px": 1000.0,
+      "height_css_px": 950,
+      "id": "topology_slope",
+      "number": "6",
+      "files": [
+        {
+          "path": "figures/BETAHEATMAPS.svg",
+          "sha256": "7a652d90f77dc99fc3b145f45d53ad744b7c58b1cc608a334ec8435c281d51c3"
+        },
+        {
+          "path": "figures/BETAHEATMAPS.pdf",
+          "sha256": "8a8cd8b02cbd3336a23302e7e0883618a219d43a71c58b60de189c47f2ff92a7"
+        },
+        {
+          "path": "figures/BETAHEATMAPS.png",
+          "sha256": "cedde8cb5e60cc281c08b7ce79c41924077ff405eb7e0550312a25760fe4e495"
+        },
+        {
+          "path": "figures/BETAHEATMAPS.html",
+          "sha256": "5801a1475886ccbb7410d84df3255abcaa6c26155c3e724fd5144a7a2be8962a"
+        },
+        {
+          "path": "figures/BETAHEATMAPS_whole_curve.svg",
+          "sha256": "8e466fceb23474daccbaa9d662a478ffa5e70d7531af4c81dac17c340d5e3111"
+        },
+        {
+          "path": "figures/BETAHEATMAPS_whole_curve.pdf",
+          "sha256": "6de938ca09a372f56eb1f10f472b2a579edc103aef2bd7de10c3f5164c64a413"
+        },
+        {
+          "path": "figures/BETAHEATMAPS_whole_curve.png",
+          "sha256": "8e7ae909b2ecf4d54bb1db97273a3f9e8876d1ba5e12732042063828dd9d872f"
+        },
+        {
+          "path": "figures/BETAHEATMAPS_target_difference.svg",
+          "sha256": "f0af6eb1504a95b8844567874a3c69345a153f504218bd437087247b5f15c4a9"
+        },
+        {
+          "path": "figures/BETAHEATMAPS_target_difference.pdf",
+          "sha256": "f7bc74d540fd26492cc1f947cb2c397f01c57e296abea59622128d068bbfa323"
+        },
+        {
+          "path": "figures/BETAHEATMAPS_target_difference.png",
+          "sha256": "49551abd962a08931445571c4d76e3b5652b9a4f0b16f3a7f2bad8698cb7c3bc"
+        }
+      ],
+      "publication_label": "BETAHEATMAPS"
+    },
+    {
+      "width_css_px": 1000.0,
+      "height_css_px": 580.0,
+      "id": "beta_contrast",
+      "number": "7",
+      "files": [
+        {
+          "path": "figures/BETARECOVERY.svg",
+          "sha256": "d7a0adc1273d9700443a05f325e2a65683462c61646ba9f9aee18dc58429e622"
+        },
+        {
+          "path": "figures/BETARECOVERY.pdf",
+          "sha256": "b1e04195c46f228a5f2f082d69f330f240dac8ded2b71a51b2fabf3494abcf46"
+        },
+        {
+          "path": "figures/BETARECOVERY.png",
+          "sha256": "46e6aec04117236eca270e4fb78a7b8798709705896ab63fd98b4308996bec73"
+        }
+      ],
+      "publication_label": "BETARECOVERY"
+    },
+    {
+      "width_css_px": 1000.0,
+      "height_css_px": 900.0,
+      "id": "raw_grouping",
+      "number": "8",
+      "files": [
+        {
+          "path": "figures/GROUPINGS.svg",
+          "sha256": "8b525db68823b49fa5c268697610a4ad217063a56e4bd54b3eb9fb0d1fdf2f12"
+        },
+        {
+          "path": "figures/GROUPINGS.pdf",
+          "sha256": "06791ac768730b76f405752b24d19153360553d9a5cac0c3970d7b163c78afd6"
+        },
+        {
+          "path": "figures/GROUPINGS.png",
+          "sha256": "844b076d913315f3555f8fb5af6f1de853988e3f2fb1921ced89b168b2602cdc"
+        }
+      ],
+      "publication_label": "GROUPINGS"
+    },
+    {
+      "width_css_px": 1000.0,
+      "height_css_px": 1180.0,
+      "id": "separate_group_examples",
+      "number": "9",
+      "files": [
+        {
+          "path": "figures/GROUPFITS.svg",
+          "sha256": "4a25aa46ca38a7508fe6f623a8b228b55b61188851013823e55cd32433d87c86"
+        },
+        {
+          "path": "figures/GROUPFITS.pdf",
+          "sha256": "c2c8ad9bf15b6e5457484af7c6315f284187f6faa4fbbf4c991dffe5f7e16380"
+        },
+        {
+          "path": "figures/GROUPFITS.png",
+          "sha256": "3575b2c189737230d2836b9a5b41e6b11deac9de3450e8a8558e4729b15f9004"
+        }
+      ],
+      "publication_label": "GROUPFITS"
+    },
+    {
+      "width_css_px": 1000.0,
+      "height_css_px": 750.0,
+      "id": "sampling_recovery",
+      "number": "10",
+      "files": [
+        {
+          "path": "figures/SUBSAMPLING.svg",
+          "sha256": "0a3df5568dba6fa687916a31973acbbc32b807d905e15e6e8d3527f02f8815aa"
+        },
+        {
+          "path": "figures/SUBSAMPLING.pdf",
+          "sha256": "367f5d06e25fd4961366d9918d364fc86a177b6df53dfc7d9b4779b73d6bc918"
+        },
+        {
+          "path": "figures/SUBSAMPLING.png",
+          "sha256": "1e6e3f49921db3ded8e36eb8599bed92beb3f5f8a2aa4e016b98bce52f091152"
+        }
+      ],
+      "publication_label": "SUBSAMPLING"
+    },
+    {
+      "id": "ppk_explorer",
+      "number": "11",
+      "files": [
+        {
+          "path": "figures/EMPIRICALCURVES.html",
+          "sha256": "2f90b4e1fd28648f450dac532d962a19fa4806ea2412a400890466d052dca29e"
+        }
+      ],
+      "publication_label": "EMPIRICALCURVES"
+    },
+    {
+      "width_css_px": 1000,
+      "height_css_px": 950,
+      "id": "ppk_recovery",
+      "number": "12",
+      "files": [
+        {
+          "path": "figures/EMPIRICALRECOVERY.svg",
+          "sha256": "e548383e0bfb7fec8f6c0b6f5a65c82be07dd2d807d4e8e460da3a7c79db9e12"
+        },
+        {
+          "path": "figures/EMPIRICALRECOVERY.pdf",
+          "sha256": "f213b171802b4a585489a2fd0aba6a61dd1f934909bb5d83a186a3768f4dd4b0"
+        },
+        {
+          "path": "figures/EMPIRICALRECOVERY.png",
+          "sha256": "4f910b9e2ef4c256aa3c5192c0aa0b1b3832c295e79abf564be4070bcb1b95b0"
+        }
+      ],
+      "publication_label": "EMPIRICALRECOVERY"
+    },
+    {
+      "width_css_px": 1000,
+      "height_css_px": 820,
+      "id": "noise_sensitivity",
+      "number": "S1",
+      "files": [
+        {
+          "path": "figures/NOISE.svg",
+          "sha256": "9573b1e1628dfa0145660d2c55d782e5a98cb7eafa8c6187e38db6ded2aa872d"
+        },
+        {
+          "path": "figures/NOISE.pdf",
+          "sha256": "7a6e6bb868ed8ac128ebd7d98074f32fea4410ee57bfdeb294673404c3025bd1"
+        },
+        {
+          "path": "figures/NOISE.png",
+          "sha256": "fa6d6d5070444046340ce5408c6caf8b50129e75a1b22debf4d21349d030e76d"
+        }
+      ],
+      "publication_label": "NOISE"
+    }
+  ],
+  "tables": [
+    {
+      "number": 1,
+      "title": "Parameter and terminology reference",
+      "path": "tables/01-parameter-and-terminology-reference.csv",
+      "sha256": "6ff6f10339af29c54f1556379df3973097fbd613b9348f7961e20340c955717f",
+      "note": "Displayed values and text; blank fields retain merged section headings."
+    },
+    {
+      "number": 2,
+      "title": "Independent families and reused observations",
+      "path": "tables/02-independent-families-and-reused-observations.csv",
+      "sha256": "8f52064e37e933b18fee22d65d9c105b6938055cf28bbd3e40b210e8a8043a80",
+      "note": "Displayed values and text; blank fields retain merged section headings."
+    },
+    {
+      "number": 3,
+      "title": "How much recovery is lost when distances are estimated from sequences?",
+      "path": "tables/03-how-much-recovery-is-lost-when-distances-are-estimated-from-sequences.csv",
+      "sha256": "2ac6471d3bb864637260ec3dafa7eed0423ebadfd8e6d69b83f46c0de140e69c",
+      "note": "Displayed values and text; blank fields retain merged section headings."
+    },
+    {
+      "number": 4,
+      "title": "Where this could inform applied research",
+      "path": "tables/04-where-this-could-inform-applied-research.csv",
+      "sha256": "19adb30cfb198c6546bcfacb23882be3cf19e233b29b7cde12cb8324afee6f44",
+      "note": "Displayed values and text; blank fields retain merged section headings."
+    },
+    {
+      "number": 5,
+      "title": "TL;DR: main findings",
+      "path": "tables/05-tl-dr-main-findings.csv",
+      "sha256": "46b3d75315514cbd095dde659d884803d5da977f399d7e9921f31c431d793abd",
+      "note": "Displayed values and text; blank fields retain merged section headings."
+    }
+  ],
+  "additional_data": [
+    {
+      "path": "tables/paired-recovery-overall-full-precision.csv",
+      "sha256": "e9e53293e626f4340fd887df62900e6c5a685208dd571a83e845de6c7083a4a9"
+    },
+    {
+      "path": "tables/paired-recovery-cells-full-precision.csv",
+      "sha256": "0f236dec55109759f3774f192cf897754203106280b3d85cef26fd4ff1c28a3e"
+    },
+    {
+      "path": "tables/sampling-recovery-summary.csv",
+      "sha256": "ab868906c05531faf22e0c6c38d9bf495497b2c65bbd810cfef017f62e5f0f6e"
+    },
+    {
+      "path": "tables/sampling-recovery-beta-summary.csv",
+      "sha256": "dd8b5098f81e456c8d02df8198b9973b81ec33f76197b62fad9e9b00483d3d9d"
+    },
+    {
+      "path": "tables/sampling-recovery-contrasts.csv",
+      "sha256": "6afd050df4acb4ecd230541f7fede69cb69ab707b75e5f25b2a69af0eb8d025c"
+    },
+    {
+      "path": "tables/sampling-recovery-conditions.csv",
+      "sha256": "7a06611620633a438f6a8edd07a120fbe28fd74b38c8828ee0575a6800d6af87"
+    },
+    {
+      "path": "tables/sampling-recovery-condition-contrasts.csv",
+      "sha256": "db665eee4cb7dcb6d2f8d748105a8c1f415c3b623e1f9da3b6356f4999e99f50"
+    },
+    {
+      "path": "tables/sampling-recovery-fit-status.csv",
+      "sha256": "9d9c5f8e6250338bf12922fde02b858903259ac8592b078a2549025382e13f11"
+    },
+    {
+      "path": "tables/separate-group-recovery-summary.csv",
+      "sha256": "6fe02fdef70e9d8d58451c7ffcf8bbf0056592aa648d4e6c08982c14f87cdbcc"
+    },
+    {
+      "path": "tables/separate-group-recovery-beta-summary.csv",
+      "sha256": "6be0184f6fa492725924c2a9aa1fa94015034253f0f5d4e34a548ce71133cb5c"
+    },
+    {
+      "path": "tables/separate-group-recovery-paired-contrasts.csv",
+      "sha256": "37eff425d867417a009821d9b4e879aaa81dc3a32904ee92ff4e0894e616dbac"
+    },
+    {
+      "path": "tables/separate-group-recovery-conditions.csv",
+      "sha256": "160439c49ad8feeef1ccb9bc16703f99322ba241e9cff0270fd7d4267a71644f"
+    },
+    {
+      "path": "tables/separate-group-recovery-conditional-diagnostics.csv",
+      "sha256": "9f810a28595ddd0c0900f677fffe01f16cd667de5b64373f961c4a8c77740fb1"
+    },
+    {
+      "path": "tables/separate-group-recovery-fit-status.csv",
+      "sha256": "4061e912b943b7acc1fa78a51807603ad4605c5165e27d165a31b94862aba885"
+    },
+    {
+      "path": "tables/separate-group-recovery-full-groups.csv",
+      "sha256": "e855c76983d856d7049dc7afc2614dbe3db69b280216f6f28a16c26d470d7ab7"
+    },
+    {
+      "path": "tables/separate-group-recovery-grouping-families.csv",
+      "sha256": "b31bb89ff950bcf3f4467f450541cb57e58cb912b11d5e0cc322bfabce001c77"
+    },
+    {
+      "path": "tables/twilight-context-summary.csv",
+      "sha256": "49c32fed9c2ee35b1b1dc159975066c43d39f56c8f5dbef3781140b8e0362b34"
+    },
+    {
+      "path": "tables/twilight-context-families.csv",
+      "sha256": "00fd2709278ae9d38cdbaa04a33a28c52e4f09b64f24a3141a0c4afceaf65eb9"
+    },
+    {
+      "path": "tables/twilight-context-expected-boundaries.csv",
+      "sha256": "1645f1e5766a8d4a2746441c895a2610efedbea05a18f27248e546ce4df77210"
+    },
+    {
+      "path": "tables/paired-target-cells-full-precision.csv",
+      "sha256": "c4c1d2657ab68641412f1b48011363dc4b178930231e0d7ac71ef135b85087d1"
+    },
+    {
+      "path": "tables/paired-target-overall-full-precision.csv",
+      "sha256": "a470030634d3b48374e4cab7b6f4ee9b42ef59378de57c8037b1d5ba4da2af97"
+    },
+    {
+      "path": "tables/sequence-length-controls.csv",
+      "sha256": "4b4f8305687c1fb2f1d2f2a8a7c3f167738c31204989bcf8b00f0aa0507ae77c"
+    },
+    {
+      "path": "tables/matched-sequence-controls.csv",
+      "sha256": "405e3c5f1195aa32ef2fc4e1030fa8d1cf57710eda9318d0e70ef7e6566c4203"
+    },
+    {
+      "path": "tables/distance-ceiling-controls.csv",
+      "sha256": "4b7e9315ee3464eefa7deb9b0f3468036cc57bc95b56efb7cee38210080acadc"
+    },
+    {
+      "path": "tables/nested-pair-losses.csv",
+      "sha256": "46f87aa562d3142a927fd0d39c020e0fda5c27060541e0f04ca63c94c1f340be"
+    },
+    {
+      "path": "tables/raw-grouping-collections.csv",
+      "sha256": "9cbac6dc4fce0cc2129377672a6895489f1633a0bce2d93522267157d1b9faf1"
+    },
+    {
+      "path": "tables/focal-family-groups.csv",
+      "sha256": "34093d8da7fb00cdc3335ed85dec572548a810dde7a0792ee63c82b5359c3978"
+    },
+    {
+      "path": "tables/focal-removal-summary.csv",
+      "sha256": "0b40b26f8b7adfcd43d88e292eeaebd0255e63d8b5810e865a70c43ae3723367"
+    },
+    {
+      "path": "tables/focal-removal-families.csv",
+      "sha256": "5efb0c655ff90ead6462bbf038adcda2f8ad28b1469f9da6795c1e7adef3e81e"
+    },
+    {
+      "path": "tables/focal-search-rerun-scores.csv",
+      "sha256": "42521f06d9e481fbb631a0ad1dd3ed9cd34f06cc4f33600f999b044f1dd713e8"
+    },
+    {
+      "path": "tables/raw-grouping-summary.csv",
+      "sha256": "799b91d360ee2d7b69b0ea707a02b144a318bd6bd4925619ec873a66b87d03a5"
+    },
+    {
+      "path": "tables/raw-grouping-structural-variation.csv",
+      "sha256": "1fd00333faf63aea91f4c5f8ded0482b4f3b32f5a0247979149d512c27d88763"
+    },
+    {
+      "path": "tables/identity-expansion-design.csv",
+      "sha256": "71e460fdd1700d3f2fc92e183d8f009493adba87f9d32548cd5bcf055c63eff5"
+    },
+    {
+      "path": "tables/identity-expansion-description-values.csv",
+      "sha256": "9fa18cbce71e5778a1e4c293f5f4f3bb0f101a87a4ed6ed2894ba718b5b656d4"
+    },
+    {
+      "path": "tables/distance-spread-families.csv",
+      "sha256": "e742080b1813267f973e0ee031125ad4f9283cac8d6a18e20caa181116c669e2"
+    },
+    {
+      "path": "tables/distance-spread-plotted-families.csv",
+      "sha256": "09e0f85e0e2a50055c08ee7546b5b689bf3520b693c51d69ef2e9380794dd174"
+    },
+    {
+      "path": "tables/distance-spread-summary.csv",
+      "sha256": "193745beecccfc24c8195f850f00967f0acfda346d04095aaedf0be901493895"
+    },
+    {
+      "path": "tables/distance-spread-depth-medians.csv",
+      "sha256": "bb2f010e18c44e3b56fe977d6aba36ac851a5240078d85c71c241648a5eaef94"
+    },
+    {
+      "path": "tables/topology-target-comparison.csv",
+      "sha256": "a262ee9aacab3a2c44bf029f0c13b4494cf0442a57774dd053e2f8d2157ddf30"
+    },
+    {
+      "path": "tables/beta-endpoint-comparison.csv",
+      "sha256": "7a7576abb8fd6b671d5ae95e801f3d8169616c2df4bff6b8acbc3c9f763cbcf1"
+    },
+    {
+      "path": "tables/noise-recovery.csv",
+      "sha256": "7adb20a47029f73059762a34a3921f4e95b0d13a0bdfca33396d4c7d3bdaf7fb"
+    },
+    {
+      "path": "tables/noise-paired_changes.csv",
+      "sha256": "75f9217b86c5d4ae66cf2a8e25c61b77ba7f8bacf2fe5b9a05456a2aafcc9a95"
+    },
+    {
+      "path": "tables/ppk1-group-representation-draws.csv",
+      "sha256": "d60028b19e7c33d85922b3e3c1514b2a47799b0b90b2738fa74c4eb2d9214f79"
+    },
+    {
+      "path": "tables/ppk1-group-representation-summary.csv",
+      "sha256": "4fd74d8efed265ab3e9a122117b0ba9182a42f3328e082d181c5220ab7959b5f"
+    },
+    {
+      "path": "tables/separate-group-paired-family-errors.csv",
+      "sha256": "31f127548a9b2d8a5bcf182b5580d8f3be54b4a0db623c7d7245e25d66e54fa1"
+    }
+  ]
+}

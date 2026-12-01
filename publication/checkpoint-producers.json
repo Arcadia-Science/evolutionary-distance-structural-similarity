@@ -1,0 +1,97 @@
+{
+  "note": "Upstream producer code for every input dataset. These are not all safe no-refit build steps; follow their protocols and archived provenance.",
+  "datasets": {
+    "boundary_extension": [
+      "scripts/boundary_extension.py",
+      "scripts/boundary_extension_followup.py",
+      "scripts/boundary_extension_report.py",
+      "scripts/audit_boundary_extension.py"
+    ],
+    "clamp_controls": [
+      "scripts/clamp_controls.py"
+    ],
+    "dense_core": [
+      "scripts/study_design.py",
+      "scripts/dense_core.py",
+      "scripts/dense_core_report.py"
+    ],
+    "dense_topology": [
+      "scripts/dense_topology.py",
+      "scripts/dense_topology_report.py"
+    ],
+    "grouping_baseline": [
+      "scripts/grouping_baseline.py"
+    ],
+    "identity_anchored_pilot": [
+      "src/twilight_zone_explorer/cli.py",
+      "scripts/identity_anchored_report.py"
+    ],
+    "identity_zone_retention": [
+      "scripts/identity_zone_retention.py"
+    ],
+    "length_controls": [
+      "scripts/length_controls.py"
+    ],
+    "matched_controls": [
+      "scripts/matched_controls.py"
+    ],
+    "matched_removal": [
+      "scripts/matched_removal.py"
+    ],
+    "mixed_family_confirmation": [
+      "scripts/mixed_family_confirmation.py",
+      "scripts/mixed_family_confirmation_report.py"
+    ],
+    "nested_sampling": [
+      "scripts/nested_sampling.py"
+    ],
+    "sampling_recovery": [
+      "scripts/sampling_recovery.py",
+      "scripts/summarize_sampling_recovery.py"
+    ],
+    "separate_group_recovery": [
+      "scripts/separate_group_recovery.py",
+      "scripts/summarize_separate_group_recovery.py"
+    ],
+    "sequence_identity_context": [
+      "scripts/sequence_identity_context.py"
+    ],
+    "study_consolidation": [
+      "scripts/study_tree_figures.py"
+    ],
+    "study_design": [
+      "scripts/study_design.py"
+    ],
+    "identity_expansion": [
+      "scripts/run_identity_expansion.py",
+      "scripts/mixed_family_confirmation.py",
+      "scripts/audit_identity_expansion.py",
+      "scripts/nested_sampling.py",
+      "scripts/sampling_recovery.py",
+      "scripts/separate_group_recovery.py",
+      "scripts/summarize_sampling_recovery.py",
+      "scripts/summarize_separate_group_recovery.py",
+      "scripts/identity_zone_retention.py",
+      "scripts/summarize_identity_expansion.py",
+      "scripts/audit_focal_family_groups.py"
+    ],
+    "mixed_family_pilot": [
+      "scripts/mixed_family_pilot.py"
+    ],
+    "focal_family": [
+      "scripts/run_focal_family_study.py",
+      "scripts/focal_family_grouping.py",
+      "scripts/audit_focal_family_searches.py",
+      "scripts/audit_focal_family_groups.py",
+      "scripts/nested_sampling.py",
+      "scripts/matched_removal.py",
+      "scripts/sampling_search_rerun.py",
+      "scripts/sampling_recovery.py",
+      "scripts/separate_group_recovery.py",
+      "scripts/summarize_sampling_recovery.py",
+      "scripts/summarize_separate_group_recovery.py",
+      "scripts/identity_zone_retention.py",
+      "scripts/summarize_identity_expansion.py"
+    ]
+  }
+}

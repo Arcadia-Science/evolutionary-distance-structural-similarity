@@ -1,0 +1,15 @@
+{
+  "python": "3.13.2 | packaged by conda-forge | (main, Feb 17 2025, 14:01:04) [Clang 18.1.8 ]",
+  "platform": "macOS-15.5-x86_64-i386-64bit-Mach-O",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "statsmodels": "0.15.0",
+    "pyarrow": "25.0.1",
+    "biopython": "1.86",
+    "beautifulsoup4": "4.14.3",
+    "pydantic": "2.11.7"
+  }
+}

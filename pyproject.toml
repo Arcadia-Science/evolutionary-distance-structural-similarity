@@ -1,0 +1,108 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "twilight-zone-explorer"
+description = "Mapping when a phylogeny can resolve the sequence-structure divergence relationship"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { file = "LICENSE" }
+dependencies = [
+    # NB numpy's Generator *distribution* methods (choice(p=...), lognormal) are not
+    # guaranteed stream-stable across versions, so byte-identical reproduction only holds
+    # within one numpy build. Historical fit replay uses publication/conda-replay-osx-64.lock
+    # plus requirements-analysis.txt; environment.yml is the general development recipe.
+    # io.write_parquet records numerical build identity as well as package versions.
+    "numpy>=2.1",
+    "beautifulsoup4>=4.12",
+    "scipy>=1.11",
+    "pandas>=2.1",
+    "pyarrow>=14",
+    "dendropy>=4.6,<6",
+    "biopython>=1.88",
+    "statsmodels>=0.14",
+    "scikit-learn>=1.3",
+    "threadpoolctl>=3.1",
+    "matplotlib>=3.8",
+    "arcadia-pycolor==0.6.5",
+    "seaborn>=0.13",
+    "pydantic>=2.5",
+    "typer>=0.9",
+    "pyyaml>=6",
+    "joblib>=1.4",
+    "tqdm>=4.66",
+    # Security floors for dependencies used by plotting, HTML parsing and CLI output.
+    "pillow>=13.0.0",
+    "soupsieve>=4.0",
+    "pypdf>=7.1.0",
+    "pygments>=2.20.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "pytest-xdist>=3.5"]
+
+[project.scripts]
+tze = "twilight_zone_explorer.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/twilight_zone_explorer"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: long-running checks, excluded from the default CI gate",
+    "reproducibility: byte-identical reproduction; expected to break on a numpy bump",
+]
+
+[tool.ruff]
+# The directories to consider when resolving first- vs. third-party imports
+src = ["src"]
+
+line-length = 100
+indent-width = 4
+
+# run ruff on jupyter notebooks (this is not enabled by default)
+extend-include = ["*.ipynb"]
+
+[tool.ruff.lint.per-file-ignores]
+# ignore star and unused imports
+"__init__.py" = ["F403", "F405"]
+# typer's API *requires* calling typer.Argument/Option in parameter defaults; B008 is a
+# false positive for a typer CLI, not a smell to work around.
+"src/twilight_zone_explorer/cli.py" = ["B008"]
+
+[tool.ruff.lint]
+select = [
+    # flake8-bugbear
+    "B",
+    # pycodestyle error
+    "E",
+    # pyflakes
+    "F",
+    # isort
+    "I",
+    # pyupgrade
+    "UP",
+    # pycodestyle warning
+    "W",
+]
+
+# rule codes to ignore
+ignore = []
+
+# Allows fix for all enabled rules when `--fix` is provided
+fixable = ["ALL"]
+unfixable = []
+
+[tool.ruff.format]
+# Like Black, use double quotes, indent with spaces, and respect trailing commas
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "auto"
+
+[tool.ruff.lint.isort]
+order-by-type = true
+no-lines-before = ["future", "standard-library"]

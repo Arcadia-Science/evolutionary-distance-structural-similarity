@@ -1,0 +1,226 @@
+{
+  "protocol": "focal-family-grouping/v1",
+  "families": 900,
+  "distances": 6,
+  "beta_values": [
+    -1.9,
+    0,
+    10
+  ],
+  "background_sequences": 0,
+  "note": "Current fit-time and summary provenance. Detailed family audits are in the checkpoint release; earlier migration validation predates the conditional-bootstrap correction.",
+  "records": {
+    "sampling-recovery/manifest.json": {
+      "source": "results/focal_family/sampling_recovery/manifest.json",
+      "sha256": "be651cfbb0e541f705698b1c093fccbf7a639b85d9a70553722cbafc87bcc160",
+      "record": {
+        "protocol": "sampling-recovery/v1",
+        "fitter": "ou-amplitude-profile/v1",
+        "half_distances": [
+          0.1,
+          3.981071705534973,
+          100.0
+        ],
+        "sizes": [
+          8,
+          16,
+          24,
+          32
+        ],
+        "draws": 20,
+        "limit": null,
+        "python": "3.13.2",
+        "numpy": "2.3.5",
+        "pandas": "2.3.3",
+        "sources": {
+          "scripts/sampling_recovery.py": "d90a2b10d2a42c480b1411af881c6acd37e046d15d25e2c9b9e72b24138c5ed2",
+          "src/twilight_zone_explorer/sampling_recovery.py": "84fbb020659bb4703cccccf1fd0485bbae46c7253bf1f670900bc993964aba7c",
+          "src/twilight_zone_explorer/inference.py": "9e655c7ce2a1e7ca601c9c571f16715d34d318307648cfb1cbef0b8993cc484f",
+          "src/twilight_zone_explorer/sampling.py": "1138f713c5076936ee8a80a0c6b2625214e5a7b9d3b00ea4fced5095b662bbac",
+          "src/twilight_zone_explorer/sequence_grouping.py": "bef93945f1265849228bf61975ff2bd37984989e0d61b6fcbe917efe8ab523b8",
+          "docs/focal-family-grouping.md": "d52e1d79c7420873c4e7491bb4c54f4f2b8da6d984dc2350be4c6ad9ca6e57f3",
+          "results/focal_family/focal_family_grouping/manifest.json": "879dd4a5ca16eb127b02e00b35b8b5b045a3c57df97db9608f31ca8f13ff1049",
+          "results/focal_family/focal_family_grouping/audit.json": "1a3a33cb554d6906e2e080b9d47f72dd5bbd4927239ce7694866dc9b6f990830",
+          "results/focal_family/focal_family_grouping/scores.csv": "9cbac6dc4fce0cc2129377672a6895489f1633a0bce2d93522267157d1b9faf1",
+          "results/focal_family/nested_sampling/audit.json": "bc47aa00ef18917d934c5d448ea5d18b670481307bd11446d708d4e1329fdae1"
+        }
+      }
+    },
+    "sampling-recovery/audit.json": {
+      "source": "results/focal_family/sampling_recovery/audit.json",
+      "sha256": "1998c1f3296dedf4275a4990576d8c18da6e5709a0109c6bc7a6759ef120c5e2"
+    },
+    "sampling-recovery/summary-audit.json": {
+      "source": "results/focal_family/sampling_recovery/summary-audit.json",
+      "sha256": "1041c07642ea9607ca9a2e26d6a036f625116928ce9d803ac61bc0329d4c4a03",
+      "record": {
+        "status": "passed",
+        "families": 900,
+        "fit_records": 664200,
+        "bootstrap_draws": 2000,
+        "bootstrap_seed": 20260919,
+        "strata": "18 beta-by-distance cells; whole families resampled",
+        "input_audit_sha256": "1998c1f3296dedf4275a4990576d8c18da6e5709a0109c6bc7a6759ef120c5e2",
+        "script_sha256": "b6f0bdaadcf107270e6ae5aea4ef2d7f1086a4631a53839ce3e40b257d1968de",
+        "outputs": {
+          "families.csv": "d0a8d69f5a2dbd586e880d88db823f967c7b5ca2d292969ffde668f65001b55b",
+          "paired_families.csv": "49c883b44780b4f8f82aa5e023a8ad702644b0748d1547babe12b5a53886dd7a",
+          "conditions.csv": "7a06611620633a438f6a8edd07a120fbe28fd74b38c8828ee0575a6800d6af87",
+          "summary.csv": "ab868906c05531faf22e0c6c38d9bf495497b2c65bbd810cfef017f62e5f0f6e",
+          "beta_summary.csv": "dd8b5098f81e456c8d02df8198b9973b81ec33f76197b62fad9e9b00483d3d9d",
+          "contrasts.csv": "6afd050df4acb4ecd230541f7fede69cb69ab707b75e5f25b2a69af0eb8d025c",
+          "condition_contrasts.csv": "db665eee4cb7dcb6d2f8d748105a8c1f415c3b623e1f9da3b6356f4999e99f50",
+          "fit_status.csv": "9d9c5f8e6250338bf12922fde02b858903259ac8592b078a2549025382e13f11"
+        }
+      }
+    },
+    "separate-group-recovery/manifest.json": {
+      "source": "results/focal_family/separate_group_recovery/manifest.json",
+      "sha256": "4b2fdc004a3daaebecdfba9d201eae477de2592a99ae0bb66c7c4c23c1026d1d",
+      "record": {
+        "protocol": "separate-group-recovery/v1",
+        "fitter": "ou-amplitude-profile/v1",
+        "limit": null,
+        "python": "3.13.2",
+        "packages": {
+          "numpy": "2.3.5",
+          "pandas": "2.3.3",
+          "scipy": "1.17.0",
+          "joblib": "1.5.3",
+          "pyarrow": "25.0.1"
+        },
+        "sources": {
+          "scripts/separate_group_recovery.py": "d081ae48e5a366df307ed48dbf4338c72386dc6fe79d756b2ef97d15a90feb82",
+          "scripts/matched_removal.py": "8f5cb1308878009cf43f08e5d4929456f068a050b193d4fa7ad381bbc7579352",
+          "docs/focal-family-grouping.md": "d52e1d79c7420873c4e7491bb4c54f4f2b8da6d984dc2350be4c6ad9ca6e57f3",
+          "results/focal_family/focal_family_grouping/manifest.json": "879dd4a5ca16eb127b02e00b35b8b5b045a3c57df97db9608f31ca8f13ff1049",
+          "results/focal_family/focal_family_grouping/audit.json": "1a3a33cb554d6906e2e080b9d47f72dd5bbd4927239ce7694866dc9b6f990830",
+          "results/focal_family/focal_family_grouping/scores.csv": "9cbac6dc4fce0cc2129377672a6895489f1633a0bce2d93522267157d1b9faf1",
+          "results/focal_family/sampling_recovery/audit.json": "1998c1f3296dedf4275a4990576d8c18da6e5709a0109c6bc7a6759ef120c5e2",
+          "src/twilight_zone_explorer/__init__.py": "f100193f6eec46f13a1248adf86afc8cf95232907e9499925a6235db12fe79d1",
+          "src/twilight_zone_explorer/boundary_extension.py": "254c0d74f3b574293010edb75cec2a1544900ad745b578063a8481a267247a7a",
+          "src/twilight_zone_explorer/budgets.py": "47c64d76ceb58d76c92dfd2751b0e29f72b62fe79f27410ba57aad72d1ebadca",
+          "src/twilight_zone_explorer/clamp_controls.py": "f44f8a09d5a688d428ce88924861450e704963c3d6d3705d258dd1c836ca36f0",
+          "src/twilight_zone_explorer/cli.py": "2cf84cf2b9a6273ca88e0dcc067eacafc6271e487bf08df35cbffcbe592151e5",
+          "src/twilight_zone_explorer/config.py": "73f3dc09ad422253e7538c594f2b0fd34fb3317ae463bbf6a0664fadd56ef4dc",
+          "src/twilight_zone_explorer/controls.py": "d1319e0564b31b0bc589773af97be7c048823846ed3276701914fe02341461db",
+          "src/twilight_zone_explorer/dense_core.py": "b1aea78471bfb7abbf6177a2913bef2a183fa512c62c179f713c2918eef9c0b0",
+          "src/twilight_zone_explorer/dense_protocol.py": "cd4ddd5984e635672178117b8c321660c15959800d162a41c1ec54c52b1826fb",
+          "src/twilight_zone_explorer/diagnostic.py": "e33d813568d4478e361503c1e2377011f7421a422e720c12173391fc7e2f7f68",
+          "src/twilight_zone_explorer/estimands.py": "9a70e66e073d6b0be4755bd6c8d7ac3ef713f10d7a9be2a7c18d1a8db52e46db",
+          "src/twilight_zone_explorer/focal_families.py": "83986e235ca17b9a549f6e67c65f7d2a8a6c8d1cbf53f4a9183baa4562189f4f",
+          "src/twilight_zone_explorer/grouping.py": "8d2002f250493ebd119c814c6f302a0712ad9b3838c78b962107787b5810f8de",
+          "src/twilight_zone_explorer/grouping_paths.py": "2659ff9752fead36ab64f285a13ee455ca8f1bd9dc43db2067ae57cab2a35564",
+          "src/twilight_zone_explorer/inference.py": "9e655c7ce2a1e7ca601c9c571f16715d34d318307648cfb1cbef0b8993cc484f",
+          "src/twilight_zone_explorer/io.py": "53149d52b49645822768732e84c1c6bf133f2f9315bb4bbb7e52569cadd049fb",
+          "src/twilight_zone_explorer/length_controls.py": "1b43a477ccfcb18e1ee7809cc4e00e0d5a365dc83b50bf562a645d38514b305a",
+          "src/twilight_zone_explorer/mediating.py": "ebe4dc1d07d47362951c18816187659b0c74840eaa6446d4436d88cf9a0467c0",
+          "src/twilight_zone_explorer/mixed_families.py": "e4b09788f867c993fd60e44f2d9cc1c8ed8407f8fac7625198288d6e6adb14fc",
+          "src/twilight_zone_explorer/observables.py": "38cf2f481ec6fefb6f6d24e914e34536056c4b0ef9cd5f6ce4e84ca68c80474d",
+          "src/twilight_zone_explorer/pipeline.py": "8b9bc10d91f39e1b980cd091bdc2cce8b57c97301605e13ce7a4c067f92e7165",
+          "src/twilight_zone_explorer/regime_metrics.py": "48b56412f7d960d397f517a43c9f2bad196119a32cacf2dbb5f5240c342cc845",
+          "src/twilight_zone_explorer/regimes.py": "25d1f9045a711a2895222ba47fcc8e0de56e36efd2c4e8ce9015f415cef344ba",
+          "src/twilight_zone_explorer/relationships.py": "d07fe8361abdb367e32b55d34c98d6115d64cfb5f7085277c2c7922e5e4d6cda",
+          "src/twilight_zone_explorer/rng.py": "54a8c92cd54221671a0f280a9f454b70f3ffba3eb683ab6823dffc11e7527cba",
+          "src/twilight_zone_explorer/sampling.py": "1138f713c5076936ee8a80a0c6b2625214e5a7b9d3b00ea4fced5095b662bbac",
+          "src/twilight_zone_explorer/sampling_recovery.py": "84fbb020659bb4703cccccf1fd0485bbae46c7253bf1f670900bc993964aba7c",
+          "src/twilight_zone_explorer/scoring.py": "dfa543e58b39315dbb52b7308ce0d972e77f1bb5bcf3b2cb28c77a138c96cd2b",
+          "src/twilight_zone_explorer/separate_group_recovery.py": "e3b0191efae1e28c2668014fcb91870dc40eb20d7873bf730e8b113a766d2690",
+          "src/twilight_zone_explorer/sequence_grouping.py": "bef93945f1265849228bf61975ff2bd37984989e0d61b6fcbe917efe8ab523b8",
+          "src/twilight_zone_explorer/structure.py": "ed879b4478180a75605ecfb4f35f485b0b4da1914903c1ea8e5980e8ccb6a106",
+          "src/twilight_zone_explorer/substitution.py": "bc3f9cba6724abf2fdd0d076df867ba7e17ceea723fcf6de24abf6bd9bdaf6e1",
+          "src/twilight_zone_explorer/surfaces.py": "95908b2c37d90a50efeabaf9ea931ca419edb2537aec5aa66edf8fa970d870e0",
+          "src/twilight_zone_explorer/sweep.py": "25b9e157f8594ce7276e1958de91c5079edf4a440bf3cd40b6d31d31f58418b9",
+          "src/twilight_zone_explorer/trees.py": "bd7f08dede14303bb6df39fa962b5d8f2bafeeac2ee58688f6c48cc1fc72fc36",
+          "src/twilight_zone_explorer/validation.py": "89f984787c5672987ab5ce1cb478f9f60ea7bd4f7f31e3ae8eba004a905c887b",
+          "src/twilight_zone_explorer/viz/__init__.py": "4bf3524a3b432778cc066d24fce95255bb8eeaa0e5abae7d2d875fc7a98304b0",
+          "src/twilight_zone_explorer/viz/diagnostics.py": "f90d1fdea4ebb0b2cda399164289ca14aa69cda9f8da3b6213d031ffd721e3ff",
+          "src/twilight_zone_explorer/viz/style.py": "e749ee8d5b0b64b4beb1f2c5473c6667bca95681897e7024f5c106b3287fcada",
+          "src/twilight_zone_explorer/viz/surfaces.py": "0fd09ba3073cc85c1347e7529788d04b5a2a851d9f1ad3eb3151cc9804930945"
+        }
+      }
+    },
+    "separate-group-recovery/audit.json": {
+      "source": "results/focal_family/separate_group_recovery/audit.json",
+      "sha256": "a40a99c8d5fd930152ef05e7f36da9f50a2d88335b6e56151575b3ae06afd469"
+    },
+    "separate-group-recovery/summary-audit.json": {
+      "source": "results/focal_family/separate_group_recovery/summary-audit.json",
+      "sha256": "a63215fb13ba0ac428d22ad410aae8caba9d3a20fff6f36a283f1bd725772af9",
+      "record": {
+        "status": "passed",
+        "families": 900,
+        "input_audit_sha256": "a40a99c8d5fd930152ef05e7f36da9f50a2d88335b6e56151575b3ae06afd469",
+        "old_summary_audit_sha256": "1041c07642ea9607ca9a2e26d6a036f625116928ce9d803ac61bc0329d4c4a03",
+        "script_sha256": "7fbdfb6c4d757168781042be31410871c9b4c90e738b4dd9cf7161fa5e8d9c98",
+        "summary_workers": 4,
+        "summary_helper_sha256": "39298cf3cb279ffc5d33914ca879e439647d8762681250e0f1057c0cc66151da",
+        "bootstrap_draws": 2000,
+        "bootstrap_seed": 20260919,
+        "conditional_bootstrap": "finite families only; eligibility fixed within each cell",
+        "group_fit_records": 995958,
+        "family_draw_records": 329400,
+        "outputs": {
+          "beta_summary.csv": "6be0184f6fa492725924c2a9aa1fa94015034253f0f5d4e34a548ce71133cb5c",
+          "conditional_diagnostics.csv": "9f810a28595ddd0c0900f677fffe01f16cd667de5b64373f961c4a8c77740fb1",
+          "conditions.csv": "160439c49ad8feeef1ccb9bc16703f99322ba241e9cff0270fd7d4267a71644f",
+          "families.csv": "0c9ebb7fe2384a5e6fba0b004bf74344e4a3e3401a951b99b2f1c4b50cd6dd85",
+          "fit_status.csv": "4061e912b943b7acc1fa78a51807603ad4605c5165e27d165a31b94862aba885",
+          "full_groups.csv": "e855c76983d856d7049dc7afc2614dbe3db69b280216f6f28a16c26d470d7ab7",
+          "grouping_families.csv": "b31bb89ff950bcf3f4467f450541cb57e58cb912b11d5e0cc322bfabce001c77",
+          "paired_contrasts.csv": "37eff425d867417a009821d9b4e879aaa81dc3a32904ee92ff4e0894e616dbac",
+          "summary.csv": "6fe02fdef70e9d8d58451c7ffcf8bbf0056592aa648d4e6c08982c14f87cdbcc"
+        },
+        "example_selection_sha256": "b46ce4f15536a6f64bb0a2a2c3617ff8142a18a4787422a09a001dd5c8cbce2f"
+      }
+    },
+    "separate-group-recovery/examples.json": {
+      "source": "results/focal_family/separate_group_recovery/examples.json",
+      "sha256": "b46ce4f15536a6f64bb0a2a2c3617ff8142a18a4787422a09a001dd5c8cbce2f",
+      "record": [
+        {
+          "cell": 6,
+          "replicate": 0,
+          "selection": "most size-eligible groups; then most groups; then first replicate",
+          "n_groups": 1,
+          "n_size_eligible": 1
+        },
+        {
+          "cell": 7,
+          "replicate": 18,
+          "selection": "first with >=2 groups of >=3 proteins",
+          "n_groups": 2,
+          "n_size_eligible": 2
+        },
+        {
+          "cell": 8,
+          "replicate": 1,
+          "selection": "first with >=2 groups of >=3 proteins",
+          "n_groups": 2,
+          "n_size_eligible": 2
+        },
+        {
+          "cell": 9,
+          "replicate": 1,
+          "selection": "first with >=2 groups of >=3 proteins",
+          "n_groups": 2,
+          "n_size_eligible": 2
+        },
+        {
+          "cell": 10,
+          "replicate": 0,
+          "selection": "first with >=2 groups of >=3 proteins",
+          "n_groups": 4,
+          "n_size_eligible": 3
+        },
+        {
+          "cell": 11,
+          "replicate": 0,
+          "selection": "first with >=2 groups of >=3 proteins",
+          "n_groups": 7,
+          "n_size_eligible": 6
+        }
+      ]
+    }
+  }
+}

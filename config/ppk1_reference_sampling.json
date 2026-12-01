@@ -1,0 +1,14 @@
+{
+  "schema": "ppk1-reference-sampling/v1",
+  "seed": 20261013,
+  "repeats": 100,
+  "sample_sizes_excluding_fixed_reference": [1518, 1138, 759, 380, 152, 64, 32, 16, 8],
+  "bandwidth_fractions_of_full_distance_range": [0.15, 0.1, 0.2],
+  "primary_bandwidth_fraction": 0.15,
+  "grid_points": 240,
+  "distance_bins": 12,
+  "minimum_local_points": 3,
+  "method": "Local linear tricube kernel; fixed physical bandwidth across sample sizes; predict only with local observations on both sides of evaluation distance",
+  "interpretation": "Exploratory reference-comparison sampling diagnostic; no grouping, no all-pairs claim, no known natural truth; shared reference always retained",
+  "display_draw": 0
+}

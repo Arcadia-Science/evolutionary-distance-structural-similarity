@@ -1,0 +1,19 @@
+{
+  "path": "reports/reproduction-runs/ppk1-publication-checkpoints-2026-11-12.tar.gz",
+  "bytes": 2599935,
+  "sha256": "c337d780361c7bbe9f0711ef0c51ab7cd03b1e4f35eb37c92d9e031588279a89",
+  "component": "ppk1",
+  "files": [
+    "results/ppk1_empirical_sampling/benchmark_curve.csv",
+    "results/ppk1_empirical_sampling/curves.parquet",
+    "results/ppk1_empirical_sampling/example_support.csv",
+    "results/ppk1_empirical_sampling/group_representation_draws.csv",
+    "results/ppk1_empirical_sampling/group_representation_summary.csv",
+    "results/ppk1_empirical_sampling/sampling_summary.csv"
+  ],
+  "availability": "GitHub data-only prerelease. Access follows repository visibility.",
+  "download_url": "https://github.com/Arcadia-Science/evolutionary-distance-structural-similarity/releases/download/checkpoints-2026-10-15/ppk1-publication-checkpoints-2026-11-12.tar.gz",
+  "restore": "Extract at the repository root while excluding publication/input-manifest.json, after restoring the simulation checkpoints.",
+  "input_manifest_sha256": "64e1f999fac4e64b2c96b522fd19f455f0ddb14d783916a3edd39be2a3a67daa",
+  "release_url": "https://github.com/Arcadia-Science/evolutionary-distance-structural-similarity/releases/tag/checkpoints-2026-10-15"
+}

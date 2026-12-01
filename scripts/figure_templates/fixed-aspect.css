@@ -1,0 +1,75 @@
+/* Fixed-aspect page: 1rem is a fixed fraction of the frame (never below 12px) and every length is in
+   rem, % or fr, so each figure keeps one aspect ratio (--fig-w:--fig-h). 16 SVG units = 1rem.
+   Frames narrower than 720px (60rem at 12px), or zoomed in, get a readable layout that scrolls. */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+:root {
+  --paper: @@COLOR_BACKGROUND@@; --ink: @@COLOR_INK@@; --text: @@COLOR_CHARCOAL@@;
+  --line: @@COLOR_CHARCOAL@@; --white: @@COLOR_WHITE@@; --faint: @@COLOR_CHATEAU@@;
+  --track: @@COLOR_TAUPE@@;
+  --sans: 'Atkinson Hyperlegible Next', sans-serif;
+  --mono: 'Atkinson Hyperlegible Mono', monospace;
+}
+
+html { font-size: max(12px, min(calc(100vw / var(--fig-w)), calc(100vh / var(--fig-h)))); }
+html, body { margin: 0; height: 100%; background: var(--paper); }
+body { display: flex; overflow: hidden; color: var(--text); font: 400 1rem/1.4 var(--sans); }
+
+.figure {
+  flex: none;
+  margin: auto;
+  width: calc(var(--fig-w) * 1rem);
+  height: calc(var(--fig-h) * 1rem);
+  padding: 1.25rem;
+  display: grid;
+  align-content: start;
+}
+
+h1 { margin: 0; font: 600 1.375rem/1.25 var(--sans); color: var(--ink); }
+p { margin: 0; }
+.label { font-size: .9375rem; font-weight: 500; color: var(--ink); }
+.small { font-size: .875rem; line-height: 1.4; }
+.num { font-family: var(--mono); letter-spacing: -.05em; }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+:focus-visible { outline: .125rem solid var(--ink); outline-offset: .125rem; }
+
+/* Segmented toggle (aria-pressed buttons). */
+.segmented { display: inline-flex; }
+.segmented button {
+  height: 2.375rem; margin: 0; padding: 0 .875rem; cursor: pointer;
+  font: 400 .9375rem/1 var(--sans); color: var(--ink); background: var(--paper);
+  border: .0625rem solid var(--line);
+}
+.segmented button + button { border-left: 0; }
+.segmented button:first-child { border-radius: .1875rem 0 0 .1875rem; }
+.segmented button:last-child { border-radius: 0 .1875rem .1875rem 0; }
+.segmented button[aria-pressed="true"] { background: var(--line); color: var(--white); }
+
+select {
+  appearance: none; height: 2.375rem; margin: 0; padding: 0 2rem 0 .75rem; cursor: pointer;
+  font: 400 .9375rem/1 var(--sans); color: var(--ink);
+  border: .0625rem solid var(--line); border-radius: .1875rem;
+  background: var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23484B50' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right .75rem center / .75rem;
+}
+
+input[type="range"] { appearance: none; display: block; width: 100%; height: 1.75rem; margin: 0; background: transparent; cursor: pointer; }
+input[type="range"]::-webkit-slider-runnable-track { height: .375rem; background: var(--track); border-radius: .1875rem; }
+input[type="range"]::-webkit-slider-thumb { appearance: none; width: 1rem; height: 1rem; margin-top: -.3125rem; border-radius: 50%; background: var(--line); }
+input[type="range"]::-moz-range-track { height: .375rem; background: var(--track); border-radius: .1875rem; }
+input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; border: 0; border-radius: 50%; background: var(--line); }
+
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { font-family: var(--sans); font-size: 15px; fill: var(--ink); }
+svg .num { font-family: var(--mono); font-size: 14.5px; letter-spacing: -.05em; }
+svg .axis-title { font-weight: 500; }
+
+@media (max-width: 719.98px) {
+  html { font-size: 16px; }
+  body { display: block; overflow: auto; }
+  .figure { width: 100%; height: auto; margin: 0; padding: 1rem; }
+  .segmented button, select, input[type="range"] { height: 44px; }
+  .segmented { flex-wrap: wrap; gap: .25rem; }
+  .segmented button + button { border-left: .0625rem solid var(--line); }
+  .segmented button, .segmented button:first-child, .segmented button:last-child { border-radius: .1875rem; }
+}

@@ -1,0 +1,166 @@
+# packages installed in editable mode
+envs/src/**
+
+# Snakemake-related folders and files
+.snakemake/
+/input/
+/output/
+/demo/output/
+/demo/input/
+/logs
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*,cover
+.hypothesis/
+.napari_cache
+
+# Translations
+*.mo
+*.pot
+
+# Sphinx documentation
+docs/_build/
+
+# MkDocs documentation
+/site/
+
+# PyBuilder
+target/
+
+# Pycharm and VSCode
+.idea/
+venv/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# OS
+.DS_Store
+.Rhistory
+
+# written by setuptools_scm
+**/_version.py
+
+# Nextflow related folders and files
+.nextflow*
+work/
+
+# Sweep output: per-cell parquet, surfaces, figures (spec §3)
+/results/
+
+# The user's experimental families; the manifest schema is documented, contents are not
+# committed (spec §5.3)
+/data/experimental/*
+!/data/experimental/.gitkeep
+
+# External binaries are restored from the tracked checksum lock.
+/.tools/
+
+# Local Python environments and tool caches
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.nox/
+
+# Local environment variables / credentials (keep shareable examples)
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Private report and retired working-figure directory; canonical figures are tracked.
+/reports/twilight-zone-explorer.html
+/reports/figures/
+
+# Local editor settings and extension recommendations
+/.vscode/
+*.swp
+*.swo
+*~
+
+# Local review drafts; reproduction-relevant corrections are in docs/scientific-provenance.md
+/docs/code-review-2026-09-16.md
+/docs/code-review-validation-2026-09-16.md
+
+# Private publication draft and retired standalone explorer tooling
+/.local-report-archive/
+/reports/*.html
+/reports/*.js
+/reports/*.css
+
+# Loose working diagrams and editorial notes
+/reports/*.svg
+/docs/report-*.md
+/docs/tm-score-report-framing.md
+/docs/concise-report-*.md
+/docs/figure-caption-notes.md
+/docs/figure-6-tree-explorer.md
+/docs/interactive-figure-style-review.md
+/docs/evidence/interactive-style-review/
+
+# Generated publication outputs; source templates and build code are versioned.
+/publication/reports/figures/
+/publication/reports/twilight-zone-explorer.html
+/publication/share/
+/reports/reproduction-runs/
+/reports/interactive-figures/
+
+# Portable saved-data bundle generated from the publication input manifest.
+/reports/publication-checkpoints.tar.gz
+
+# The report narrative, templates and authored fragments are private.
+/publication/reports/
+
+# Generated and historical audit records stay local; retain the required PPK1 input manifest.
+/docs/evidence/*
+!/docs/evidence/ppk1/
+/docs/evidence/ppk1/*
+!/docs/evidence/ppk1/input-manifest.json
+/publication/figure-inventory-validation.json
+/publication/reproduction-validation.json
+/publication/identity-expansion-validation.json
+/publication/focal-family-validation.json
+
+# Private planning, editorial notes and detailed working reviews.
+/.local-notes/

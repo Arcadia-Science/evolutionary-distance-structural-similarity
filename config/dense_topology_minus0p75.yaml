@@ -1,0 +1,95 @@
+name: dense_topology_minus0p75
+tree_axes:
+  n_taxa:
+  - 32
+  mean_pw_distance:
+  - 0.03
+  - 0.0521505133091793
+  - 0.0906558679470297
+  - 0.157591668264226
+  - 0.2739495464409765
+  - 0.4762203155904597
+  - 0.8278377968767291
+  - 1.4390722014620525
+  - 2.501611799840559
+  - 4.348677982066173
+  - 7.559526299369237
+  - 13.141105896211556
+  - 22.843847264590558
+  - 39.71061202682966
+  - 69.03096003402791
+  - 120.0
+  beta:
+  - -0.75
+  clock_cv:
+  - 0.3
+  height_model: coalescent
+substitution:
+  matrix: WAG
+  gamma_alpha:
+  - 1.0
+  p_inv:
+  - 0.0
+  seq_length:
+  - 300
+relationships:
+- name: ou_saturating
+  x_variable: d
+  params:
+    S_inf:
+    - 0.6
+    k:
+    - 6.931471805599452
+    - 4.373463043800362
+    - 2.759468628298539
+    - 1.7411069978876472
+    - 1.0985642478430713
+    - 0.6931471805599453
+    - 0.4373463043800359
+    - 0.2759468628298538
+    - 0.1741106997887647
+    - 0.1098564247843071
+    - 0.0693147180559945
+    - 0.0437346304380035
+    - 0.0275946862829853
+    - 0.0174110699788764
+    - 0.0109856424784307
+    - 0.0069314718055994
+noise:
+  sigma0:
+  - 0.02
+  sigma1:
+  - 0.0
+  sigma_max: 0.25
+inference:
+  distance_estimator: identity_inverse
+  candidate_forms:
+  - ou_saturating
+  bootstrap: 0
+  block_target_count: 8
+  bootstrap_scheme: dirichlet
+  h_max_epsilon: 0.001
+  saturation_policy: censor
+scoring:
+  param_rel_tol: 0.25
+  ci_level: 0.95
+  # Deprecated hash-only field: does not control coverage scoring.
+  require_ci_coverage: false
+  power_threshold: 0.8
+runtime:
+  seed_policy: legacy  # Preserve the completed experiment; new studies use scientific_v1.
+  replicates: 50
+  simulator: native
+  n_jobs: 4
+  seed: 20260101
+  results_dir: results/dense_topology/minus0p75
+resolution_scenarios:
+- label: fine_5pct
+  delta_abs: 0.1
+  delta_rel: 0.05
+- label: coarse_25pct
+  delta_abs: 0.1
+  delta_rel: 0.25
+- label: absolute_only
+  delta_abs: 0.1
+  delta_rel: 0.0

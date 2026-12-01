@@ -1,0 +1,79 @@
+# Four OU curves anchored by expected identity at half response; WAG alpha=1 p_inv=0.
+name: identity_anchored_pilot
+tree_axes:
+  n_taxa:
+  - 8
+  - 32
+  - 64
+  mean_pw_distance:
+  - 0.3
+  - 1.0
+  - 5.0
+  - 20.0
+  - 40.0
+  beta:
+  - -1.9
+  - 0.0
+  - 10.0
+  clock_cv:
+  - 0.3
+  height_model: coalescent
+substitution:
+  matrix: WAG
+  gamma_alpha:
+  - 1.0
+  p_inv:
+  - 0.0
+  seq_length:
+  - 300
+relationships:
+- name: ou_saturating
+  x_variable: d
+  params:
+    S_inf:
+    - 0.6
+    k:
+    - 0.9160686636390931
+    - 0.28497492387117385
+    - 0.10755072731268324
+    - 0.02679970216590287
+noise:
+  sigma0:
+  - 0.02
+  sigma1:
+  - 0.0
+  sigma_max: 0.25
+inference:
+  distance_estimator: identity_inverse
+  candidate_forms:
+  - ou_saturating
+  - chothia_lesk
+  - sigmoid
+  bootstrap: 0
+  block_target_count: 8
+  bootstrap_scheme: dirichlet
+  h_max_epsilon: 0.001
+  saturation_policy: censor
+scoring:
+  param_rel_tol: 0.25
+  ci_level: 0.95
+  # Deprecated hash-only field: does not control coverage scoring.
+  require_ci_coverage: false
+  power_threshold: 0.8
+runtime:
+  seed_policy: legacy  # Preserve the completed experiment; new studies use scientific_v1.
+  replicates: 150
+  simulator: native
+  n_jobs: 4
+  seed: 20260101
+  results_dir: results/identity_anchored_pilot
+resolution_scenarios:
+- label: fine_5pct
+  delta_abs: 0.1
+  delta_rel: 0.05
+- label: coarse_25pct
+  delta_abs: 0.1
+  delta_rel: 0.25
+- label: absolute_only
+  delta_abs: 0.1
+  delta_rel: 0.0

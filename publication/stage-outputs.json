@@ -1,0 +1,41 @@
+{
+  "analysis": [
+    "results/beta_endpoint_comparison/cells.csv",
+    "results/distance_spread/depth_medians.csv",
+    "results/distance_spread/families.csv",
+    "results/distance_spread/plotted_families.csv",
+    "results/distance_spread/summary.csv",
+    "results/focal_family/description_values/values.csv",
+    "results/focal_family/focal_family_partitions/groups.csv",
+    "results/focal_family/sampling_recovery/beta_summary.csv",
+    "results/focal_family/sampling_recovery/condition_contrasts.csv",
+    "results/focal_family/sampling_recovery/conditions.csv",
+    "results/focal_family/sampling_recovery/contrasts.csv",
+    "results/focal_family/sampling_recovery/fit_status.csv",
+    "results/focal_family/sampling_recovery/summary.csv",
+    "results/focal_family/separate_group_recovery/beta_summary.csv",
+    "results/focal_family/separate_group_recovery/conditional_diagnostics.csv",
+    "results/focal_family/separate_group_recovery/conditions.csv",
+    "results/focal_family/separate_group_recovery/fit_status.csv",
+    "results/focal_family/separate_group_recovery/full_groups.csv",
+    "results/focal_family/separate_group_recovery/grouping_families.csv",
+    "results/focal_family/separate_group_recovery/paired_contrasts.csv",
+    "results/focal_family/separate_group_recovery/summary.csv",
+    "results/paired_recovery_comparison/cells.csv",
+    "results/paired_recovery_comparison/overall.csv",
+    "results/paired_target_comparison/cells.csv",
+    "results/paired_target_comparison/overall.csv",
+    "results/topology_target_comparison/cells.csv"
+  ],
+  "figures": [
+    "results/focal_family/raw_grouping_figure/collections.csv",
+    "results/focal_family/raw_grouping_figure/structural_variation.csv",
+    "results/focal_family/raw_grouping_figure/summary.csv",
+    "results/focal_family/separate_group_recovery/paired_family_errors.csv",
+    "results/noise_sensitivity/paired_changes.csv",
+    "results/noise_sensitivity/recovery.csv",
+    "results/twilight_plot_context/expected_boundaries.csv",
+    "results/twilight_plot_context/families.csv",
+    "results/twilight_plot_context/summary.csv"
+  ]
+}

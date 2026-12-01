@@ -1,0 +1,3 @@
+predictor,beta,n_independent_families,n_conditions,initial_recovery_pct,whole_recovery_pct,initial_only_pct,whole_only_pct,difference_pp,ci_low_pp,ci_high_pp,holm_initial_advantage_cells,holm_whole_advantage_cells
+true,0,800,256,71.78125,60.765625,11.015625,0.0,11.015625,10.664062499999998,11.374999999999998,41,0
+sequence,0,800,256,54.3984375,40.4609375,14.0390625,0.1015625,13.9375,13.210937500000004,14.671874999999998,52,0

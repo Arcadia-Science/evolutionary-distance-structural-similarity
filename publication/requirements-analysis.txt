@@ -1,0 +1,55 @@
+# Publication dependency snapshot with security updates for new installations.
+# Original build versions remain recorded in build-environment.json and Git history.
+# Install this project separately with pip install -e . --no-deps.
+# Exact fit replay requires the numerical-build lock first; see
+# docs/numerical-reproducibility.md. Package versions alone do not pin BLAS builds.
+annotated-types==0.6.0
+arcadia-pycolor==0.6.5
+beautifulsoup4==4.14.3
+biopython==1.88
+click==8.1.8
+colorspacious==1.1.2
+contourpy==1.3.3
+cycler==0.12.1
+dendropy==5.0.13
+fonttools==4.61.1
+formulaic==1.2.2
+interface-meta==2.0.1
+joblib==1.5.3
+kaleido==0.2.1
+kiwisolver==1.4.9
+markdown-it-py==2.2.0
+matplotlib==3.10.8
+mdurl==0.1.0
+narwhals==2.15.0
+numpy==2.3.5
+packaging==25.0
+pandas==2.3.3
+patsy==1.0.3
+pillow==13.0.0
+plotly==6.5.2
+pyarrow==25.0.1
+pydantic==2.11.7
+pydantic-core==2.33.2
+pypdf==7.1.0
+pygments==2.20.0
+pyparsing==3.3.1
+python-dateutil==2.9.0.post0
+pytz==2025.2
+pyyaml==6.0.3
+rich==13.9.4
+scikit-learn==1.8.0
+scipy==1.17.0
+seaborn==0.13.2
+setuptools==84.1.0
+shellingham==1.5.4
+six==1.17.0
+soupsieve==4.0
+statsmodels==0.15.0
+threadpoolctl==3.6.0
+tqdm==4.67.1
+typer==0.15.4
+typing-extensions==4.15.0
+typing-inspection==0.4.0
+tzdata==2025.3
+wrapt==2.4.1rc1

@@ -1,0 +1,10 @@
+{
+  "path": "reports/reproduction-runs/publication-checkpoints-2026-10-15.tar.gz",
+  "bytes": 228852849,
+  "sha256": "609beb9106beb00377943a154c8c6e2001c2615146cc44651300597613ab628e",
+  "contents": "2,744 saved simulation result checkpoints and a historical input manifest. The PPK1 figure supplement is a separate attachment.",
+  "release_url": "https://github.com/Arcadia-Science/evolutionary-distance-structural-similarity/releases/tag/checkpoints-2026-10-15",
+  "download_url": "https://github.com/Arcadia-Science/evolutionary-distance-structural-similarity/releases/download/checkpoints-2026-10-15/publication-checkpoints-2026-10-15.tar.gz",
+  "availability": "GitHub data-only prerelease. Access follows repository visibility.",
+  "code_version_note": "Use the publication snapshot and retain its input manifest when extracting the archive."
+}

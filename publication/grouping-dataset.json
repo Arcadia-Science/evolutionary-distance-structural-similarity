@@ -1,0 +1,17 @@
+{
+  "results_directory": "results/focal_family",
+  "protocol": "focal-family-grouping/v1",
+  "families": 900,
+  "reference_expected_identities": [
+    0.7,
+    0.5,
+    0.35,
+    0.3,
+    0.2,
+    0.1
+  ],
+  "analysis_unit": "one independently simulated 32-protein family",
+  "search_scope": "single family only; 32 sequences",
+  "grouping_audit": "scripts/audit_focal_family_groups.py",
+  "search_audit": "scripts/audit_focal_family_searches.py"
+}

@@ -1,0 +1,52 @@
+# The config the science actually gets iterated on: ~20 s single-core, a few seconds
+# across cores. Use this to look at the shape of the result, then confirm with mvp.yaml.
+#
+# The truth is LINEAR, not OU, and that is deliberate. Linear has one parameter, so it is
+# identifiable at every depth -- which makes the inner boundary a genuine dynamic-range
+# problem rather than an OU (S_inf, k) identifiability artifact that reads as a fitting
+# bug. It is also the exact quantity the textbook attenuation result applies to, so the
+# recovered slope maps straight onto the reliability ratio of approach doc §4.
+#
+# sigma1 = 0 isolates the errors-in-variables effect: with sigma1 > 0 the deep end also
+# flattens from y-noise swamping and clip bias, and the three causes cannot be separated.
+name: mvp_fast
+tree_axes:
+  n_taxa: [32]
+  mean_pw_distance: [0.1, 0.3, 1.0, 2.5, 5.0, 10.0, 20.0]
+  beta: [-1.9, 0.0, 10.0]
+  clock_cv: [0.3]
+  height_model: coalescent
+substitution:
+  matrix: WAG
+  gamma_alpha: [1.0]
+  p_inv: [0.0]
+  seq_length: [200]
+relationships:
+  - name: linear
+    x_variable: d
+    params: { s: [0.1] }
+noise:
+  sigma0: [0.02]
+  sigma1: [0.0]
+  sigma_max: 0.25
+inference:
+  distance_estimator: identity_inverse
+  candidate_forms: [linear, ou_saturating]
+  bootstrap: 0            # sandwich-free point fits only; CIs come from the full run
+  block_target_count: 8
+  bootstrap_scheme: dirichlet
+  h_max_epsilon: 0.001
+  saturation_policy: censor
+scoring:
+  param_rel_tol: 0.25
+  ci_level: 0.95
+  # Deprecated hash-only field: does not control coverage scoring.
+  require_ci_coverage: false   # no bootstrap here, so coverage is not measurable
+  power_threshold: 0.8
+runtime:
+  seed_policy: legacy  # Preserve the completed experiment; new studies use scientific_v1.
+  replicates: 60
+  simulator: native
+  n_jobs: -1
+  seed: 20260101
+  results_dir: results/mvp_fast

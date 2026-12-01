@@ -1,0 +1,288 @@
+{
+  "INTROFIG": {
+    "export_dpi": 72,
+    "width_pt": 1000,
+    "height_pt": 1180,
+    "content_bounds_pt": [
+      30.0,
+      49.53,
+      970.0,
+      1150.12
+    ],
+    "numeric_font_sizes_pt": [
+      14.5
+    ],
+    "axis_label_sizes_pt": [
+      15.0
+    ],
+    "body_label_sizes_pt": [
+      15.0
+    ],
+    "clipped_text": [],
+    "potential_text_overlaps": []
+  },
+  "SEQIDENTITY": {
+    "export_dpi": 72,
+    "width_pt": 1000,
+    "height_pt": 500,
+    "content_bounds_pt": [
+      29.85,
+      29.61,
+      970.0,
+      470.0
+    ],
+    "numeric_font_sizes_pt": [
+      14.5
+    ],
+    "axis_label_sizes_pt": [
+      15.0
+    ],
+    "body_label_sizes_pt": [
+      15.0
+    ],
+    "clipped_text": [],
+    "potential_text_overlaps": []
+  },
+  "RECOVERY": {
+    "export_dpi": 72,
+    "width_pt": 1000,
+    "height_pt": 1180,
+    "content_bounds_pt": [
+      30.0,
+      41.2,
+      970.15,
+      1150.01
+    ],
+    "numeric_font_sizes_pt": [
+      14.5
+    ],
+    "axis_label_sizes_pt": [
+      15.0
+    ],
+    "body_label_sizes_pt": [
+      15.0
+    ],
+    "clipped_text": [],
+    "potential_text_overlaps": []
+  },
+  "TREEEXAMPLES": {
+    "export_dpi": 72,
+    "width_pt": 1000,
+    "height_pt": 850,
+    "content_bounds_pt": [
+      59.9,
+      29.69,
+      970.0,
+      820.08
+    ],
+    "numeric_font_sizes_pt": [
+      14.5
+    ],
+    "axis_label_sizes_pt": [
+      15.0
+    ],
+    "body_label_sizes_pt": [
+      15.0
+    ],
+    "clipped_text": [],
+    "potential_text_overlaps": []
+  },
+  "BETARECOVERY": {
+    "export_dpi": 72,
+    "width_pt": 1000,
+    "height_pt": 580,
+    "content_bounds_pt": [
+      29.51,
+      30.0,
+      970.38,
+      550.11
+    ],
+    "numeric_font_sizes_pt": [
+      14.5
+    ],
+    "axis_label_sizes_pt": [
+      15.0
+    ],
+    "body_label_sizes_pt": [
+      15.0
+    ],
+    "clipped_text": [],
+    "potential_text_overlaps": []
+  },
+  "BETAHEATMAPS_target_difference": {
+    "export_dpi": 72,
+    "width_pt": 1000,
+    "height_pt": 950,
+    "content_bounds_pt": [
+      29.53,
+      30.0,
+      970.34,
+      920.04
+    ],
+    "numeric_font_sizes_pt": [
+      14.5
+    ],
+    "axis_label_sizes_pt": [
+      15.0
+    ],
+    "body_label_sizes_pt": [
+      15.0
+    ],
+    "clipped_text": [],
+    "potential_text_overlaps": []
+  },
+  "BETAHEATMAPS": {
+    "export_dpi": 72,
+    "width_pt": 1000,
+    "height_pt": 950,
+    "content_bounds_pt": [
+      29.53,
+      30.0,
+      961.05,
+      920.04
+    ],
+    "numeric_font_sizes_pt": [
+      14.5
+    ],
+    "axis_label_sizes_pt": [
+      15.0
+    ],
+    "body_label_sizes_pt": [
+      15.0
+    ],
+    "clipped_text": [],
+    "potential_text_overlaps": []
+  },
+  "BETAHEATMAPS_whole_curve": {
+    "export_dpi": 72,
+    "width_pt": 1000,
+    "height_pt": 950,
+    "content_bounds_pt": [
+      29.53,
+      30.0,
+      961.05,
+      920.04
+    ],
+    "numeric_font_sizes_pt": [
+      14.5
+    ],
+    "axis_label_sizes_pt": [
+      15.0
+    ],
+    "body_label_sizes_pt": [
+      15.0
+    ],
+    "clipped_text": [],
+    "potential_text_overlaps": []
+  },
+  "GROUPINGS": {
+    "export_dpi": 72,
+    "width_pt": 1000,
+    "height_pt": 900,
+    "content_bounds_pt": [
+      29.67,
+      30.25,
+      970.04,
+      870.06
+    ],
+    "numeric_font_sizes_pt": [
+      14.5
+    ],
+    "axis_label_sizes_pt": [
+      15.0
+    ],
+    "body_label_sizes_pt": [
+      15.0
+    ],
+    "clipped_text": [],
+    "potential_text_overlaps": []
+  },
+  "GROUPFITS": {
+    "export_dpi": 72,
+    "width_pt": 1000,
+    "height_pt": 1180,
+    "content_bounds_pt": [
+      65.0,
+      57.3,
+      963.69,
+      1150.5
+    ],
+    "numeric_font_sizes_pt": [
+      14.5
+    ],
+    "axis_label_sizes_pt": [
+      15.0
+    ],
+    "body_label_sizes_pt": [
+      15.0
+    ],
+    "clipped_text": [],
+    "potential_text_overlaps": []
+  },
+  "SUBSAMPLING": {
+    "export_dpi": 72,
+    "width_pt": 1000,
+    "height_pt": 750,
+    "content_bounds_pt": [
+      30.0,
+      31.34,
+      910.32,
+      720.75
+    ],
+    "numeric_font_sizes_pt": [
+      14.5
+    ],
+    "axis_label_sizes_pt": [
+      15.0
+    ],
+    "body_label_sizes_pt": [
+      15.0
+    ],
+    "clipped_text": [],
+    "potential_text_overlaps": []
+  },
+  "EMPIRICALRECOVERY": {
+    "export_dpi": 72,
+    "width_pt": 1000,
+    "height_pt": 950,
+    "content_bounds_pt": [
+      34.28,
+      57.5,
+      946.68,
+      919.97
+    ],
+    "numeric_font_sizes_pt": [
+      14.5
+    ],
+    "axis_label_sizes_pt": [
+      15.0
+    ],
+    "body_label_sizes_pt": [
+      15.0
+    ],
+    "clipped_text": [],
+    "potential_text_overlaps": []
+  },
+  "NOISE": {
+    "export_dpi": 72,
+    "width_pt": 1000,
+    "height_pt": 820,
+    "content_bounds_pt": [
+      29.89,
+      34.2,
+      970.07,
+      765.06
+    ],
+    "numeric_font_sizes_pt": [
+      14.5
+    ],
+    "axis_label_sizes_pt": [
+      15.0
+    ],
+    "body_label_sizes_pt": [
+      15.0
+    ],
+    "clipped_text": [],
+    "potential_text_overlaps": []
+  }
+}

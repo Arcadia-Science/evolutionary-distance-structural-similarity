@@ -1,0 +1,195 @@
+{
+  "schema": "numerical-build/v1",
+  "python": "3.13.2",
+  "system": "Darwin",
+  "machine": "x86_64",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "numpy_build": {
+    "Compilers": {
+      "c": {
+        "name": "clang",
+        "linker": "ld64",
+        "version": "19.1.7",
+        "commands": "x86_64-apple-darwin13.4.0-clang",
+        "args": "-march=core2, -mtune=haswell, -mssse3, -ftree-vectorize, -fPIC, -fstack-protector-strong, -O2, -pipe, -isystem, <environment>/include, -fdebug-prefix-map=<numpy-build-environment>/work=/usr/local/src/conda/numpy-2.3.5, -fdebug-prefix-map=<environment>=/usr/local/src/conda-prefix, -D_FORTIFY_SOURCE=2, -isystem, <environment>/include, -mmacosx-version-min=10.13, -mmacosx-version-min=10.13",
+        "linker args": "-Wl,-headerpad_max_install_names, -Wl,-dead_strip_dylibs, -Wl,-rpath,<environment>/lib, -L<environment>/lib, -march=core2, -mtune=haswell, -mssse3, -ftree-vectorize, -fPIC, -fstack-protector-strong, -O2, -pipe, -isystem, <environment>/include, -fdebug-prefix-map=<numpy-build-environment>/work=/usr/local/src/conda/numpy-2.3.5, -fdebug-prefix-map=<environment>=/usr/local/src/conda-prefix, -D_FORTIFY_SOURCE=2, -isystem, <environment>/include, -mmacosx-version-min=10.13, -mmacosx-version-min=10.13"
+      },
+      "cython": {
+        "name": "cython",
+        "linker": "cython",
+        "version": "3.2.1",
+        "commands": "cython"
+      },
+      "c++": {
+        "name": "clang",
+        "linker": "ld64",
+        "version": "19.1.7",
+        "commands": "x86_64-apple-darwin13.4.0-clang++",
+        "args": "-march=core2, -mtune=haswell, -mssse3, -ftree-vectorize, -fPIC, -fstack-protector-strong, -O2, -pipe, -stdlib=libc++, -fvisibility-inlines-hidden, -fmessage-length=0, -isystem, <environment>/include, -fdebug-prefix-map=<numpy-build-environment>/work=/usr/local/src/conda/numpy-2.3.5, -fdebug-prefix-map=<environment>=/usr/local/src/conda-prefix, -D_FORTIFY_SOURCE=2, -isystem, <environment>/include, -mmacosx-version-min=10.13, -mmacosx-version-min=10.13",
+        "linker args": "-Wl,-headerpad_max_install_names, -Wl,-dead_strip_dylibs, -Wl,-rpath,<environment>/lib, -L<environment>/lib, -march=core2, -mtune=haswell, -mssse3, -ftree-vectorize, -fPIC, -fstack-protector-strong, -O2, -pipe, -stdlib=libc++, -fvisibility-inlines-hidden, -fmessage-length=0, -isystem, <environment>/include, -fdebug-prefix-map=<numpy-build-environment>/work=/usr/local/src/conda/numpy-2.3.5, -fdebug-prefix-map=<environment>=/usr/local/src/conda-prefix, -D_FORTIFY_SOURCE=2, -isystem, <environment>/include, -mmacosx-version-min=10.13, -mmacosx-version-min=10.13"
+      }
+    },
+    "Machine Information": {
+      "host": {
+        "cpu": "x86_64",
+        "family": "x86_64",
+        "endian": "little",
+        "system": "darwin"
+      },
+      "build": {
+        "cpu": "x86_64",
+        "family": "x86_64",
+        "endian": "little",
+        "system": "darwin"
+      }
+    },
+    "Build Dependencies": {
+      "blas": {
+        "name": "blas",
+        "found": true,
+        "version": "3.9.0",
+        "detection method": "pkgconfig",
+        "include directory": "<environment>/include",
+        "lib directory": "<environment>/lib",
+        "openblas configuration": "unknown",
+        "pc file directory": "<environment>/lib/pkgconfig"
+      },
+      "lapack": {
+        "name": "lapack",
+        "found": true,
+        "version": "3.9.0",
+        "detection method": "pkgconfig",
+        "include directory": "<environment>/include",
+        "lib directory": "<environment>/lib",
+        "openblas configuration": "unknown",
+        "pc file directory": "<environment>/lib/pkgconfig"
+      }
+    },
+    "Python Information": {
+      "path": "<environment>/bin/python",
+      "version": "3.13"
+    },
+    "SIMD Extensions": {
+      "baseline": [
+        "SSE",
+        "SSE2",
+        "SSE3",
+        "SSSE3"
+      ],
+      "found": [
+        "SSE41",
+        "POPCNT",
+        "SSE42"
+      ],
+      "not found": [
+        "AVX",
+        "F16C",
+        "FMA3",
+        "AVX2",
+        "AVX512F",
+        "AVX512CD",
+        "AVX512_SKX",
+        "AVX512_CLX",
+        "AVX512_CNL",
+        "AVX512_ICL"
+      ]
+    }
+  },
+  "scipy_build": {
+    "Compilers": {
+      "c": {
+        "name": "clang",
+        "linker": "ld64",
+        "version": "17.0.0",
+        "commands": "cc"
+      },
+      "cython": {
+        "name": "cython",
+        "linker": "cython",
+        "version": "3.2.4",
+        "commands": "cython"
+      },
+      "c++": {
+        "name": "clang",
+        "linker": "ld64",
+        "version": "17.0.0",
+        "commands": "c++"
+      },
+      "fortran": {
+        "name": "gcc",
+        "linker": "ld64",
+        "version": "13.4.0",
+        "commands": "gfortran"
+      },
+      "pythran": {
+        "version": "0.18.1",
+        "include directory": "../../../../../..<scipy-build-environment>/lib/python3.13/site-packages/pythran"
+      }
+    },
+    "Machine Information": {
+      "host": {
+        "cpu": "x86_64",
+        "family": "x86_64",
+        "endian": "little",
+        "system": "darwin"
+      },
+      "build": {
+        "cpu": "x86_64",
+        "family": "x86_64",
+        "endian": "little",
+        "system": "darwin"
+      },
+      "cross-compiled": false
+    },
+    "Build Dependencies": {
+      "blas": {
+        "name": "Accelerate",
+        "found": true,
+        "version": "unknown",
+        "detection method": "extraframeworks",
+        "include directory": "unknown",
+        "lib directory": "unknown",
+        "openblas configuration": "unknown",
+        "pc file directory": "unknown",
+        "has ilp64": false
+      },
+      "lapack": {
+        "name": "Accelerate",
+        "found": true,
+        "version": "unknown",
+        "detection method": "extraframeworks",
+        "include directory": "unknown",
+        "lib directory": "unknown",
+        "openblas configuration": "unknown",
+        "pc file directory": "unknown",
+        "has ilp64": false
+      },
+      "pybind11": {
+        "name": "pybind11",
+        "version": "3.0.1",
+        "detection method": "config-tool",
+        "include directory": "unknown"
+      }
+    },
+    "Python Information": {
+      "path": "<scipy-build-environment>/bin/python",
+      "version": "3.13"
+    }
+  },
+  "extensions": {
+    "numpy_multiarray": "9df7ce2495dd41f62297ff65d98ea9c32c95a2b16a3cdc9f07bc57b363bddc5d",
+    "scipy_fblas": "7c23dbbe4ee014dbee068fbfbee2fa1cb967126701dc96286c73c77d23a45ced"
+  },
+  "backends": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "prefix": "libopenblas",
+      "version": "0.3.30",
+      "threading_layer": "openmp",
+      "architecture": "Nehalem"
+    }
+  ],
+  "signature": "92ce1079550e96e326f10cd3fe13b08fce46cf8bbc666c17206554630663f95b"
+}

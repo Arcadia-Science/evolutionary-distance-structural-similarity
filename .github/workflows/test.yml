@@ -1,0 +1,40 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r publication/requirements-analysis.txt
+          pip install -e ".[dev]"
+
+      # The MVP simulates natively, so CI needs no external binary. Historical exact
+      # replay is platform/build-specific; run the reproducibility-marked fixture in
+      # the artifact-locked environment documented in docs/numerical-reproducibility.md.
+      # The default gate still checks same-session statistical determinism.
+      - name: Unit tests
+        run: pytest -q -m "not slow and not reproducibility"
+
+      # The scientific acceptance checks (spec §9). Two are marked xfail(strict=True) to
+      # record findings about the model rather than hide them, so an XPASS here is a real
+      # signal that the modelling changed and needs revisiting.
+      - name: Scientific acceptance checks
+        run: pytest -q tests/test_sanity.py
+
+      - name: Validate committed publication assets
+        run: python scripts/validate_publication.py

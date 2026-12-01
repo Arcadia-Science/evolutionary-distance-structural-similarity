@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "mmseqs2": {
+    "version": "d401e78c2d18a822cdb1527d7464a043f6035a15",
+    "platform": "Darwin",
+    "architectures": ["x86_64", "arm64"],
+    "archive_url": "https://mmseqs.com/archive/d401e78c2d18a822cdb1527d7464a043f6035a15/mmseqs-osx-universal.tar.gz",
+    "archive_filename": "mmseqs-osx-universal.tar.gz",
+    "archive_sha256": "a213e9e89838d5b285020470bc4725824eb8981cd1d85f39f8c9da8d6404a387",
+    "binary_path": ".tools/mmseqs/bin/mmseqs",
+    "binary_sha256": "490b90470caf7aebda9e7d84569dcb0542837b9332d08210ecd28b9e079c753b",
+    "upstream": "https://github.com/soedinglab/MMseqs2",
+    "purpose": "Raw-sequence similarity search for the mixed-family grouping benchmark"
+  }
+}

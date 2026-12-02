@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the associated publication.
+title: Sampled evolutionary distances shape our understanding of protein structural
+  variation
+doi: 10.82153/efgy-m204
+authors:
+- family-names: Avasthi
+  given-names: Prachee
+  affiliation: Arcadia Science
+  orcid: https://orcid.org/0000-0002-1688-722X
+- family-names: Bell
+  given-names: Audrey
+  affiliation: Arcadia Science
+  orcid: https://orcid.org/0009-0008-2270-1613
+- family-names: De-Kayne
+  given-names: Rishi
+  affiliation: Arcadia Science
+  orcid: https://orcid.org/0000-0001-5569-8061
+preferred-citation:
+  title: Sampled evolutionary distances shape our understanding of protein structural
+    variation
+  type: article
+  doi: 10.82153/efgy-m204
+  authors:
+  - family-names: Avasthi
+    given-names: Prachee
+    affiliation: Arcadia Science
+    orcid: https://orcid.org/0000-0002-1688-722X
+  - family-names: De-Kayne
+    given-names: Rishi
+    affiliation: Arcadia Science
+    orcid: https://orcid.org/0000-0001-5569-8061
+  year: 2026

@@ -95,6 +95,9 @@ def test_stale_figure_and_export_rewrite_cannot_satisfy_generator(tmp_path):
     with pytest.raises(ValueError, match="old files do not count"):
         require_generated(root, "figures", set())
     require_generated(root, "figures", {old})
+    (root / old).unlink()
+    with pytest.raises(ValueError, match="EXAMPLE.svg"):
+        require_generated(root, "figures", {old})
     with pytest.raises(ValueError, match="EXAMPLE.html"):
         require_generated(root, "interactive", {old})
     with pytest.raises(ValueError, match="results/results.csv"):
@@ -172,8 +175,12 @@ def test_pdf_object_order_is_ignored_but_drawing_changes_fail(tmp_path):
     assert compare_file(a, b)["status"] == "differs"
 
 
-@pytest.mark.parametrize("changed", [False, True])
-def test_stage_comparison_stops_changed_science_before_next_stage(tmp_path, monkeypatch, changed):
+@pytest.mark.parametrize(
+    ("changed", "allow_differences"), [(False, False), (True, False), (True, True)]
+)
+def test_stage_comparison_controls_whether_next_stage_runs(
+    tmp_path, monkeypatch, changed, allow_differences
+):
     import importlib.util
     import shutil
     import sys
@@ -225,8 +232,11 @@ def test_stage_comparison_stops_changed_science_before_next_stage(tmp_path, monk
     monkeypatch.setattr(
         module, "STAGES", {"analysis": [["scripts/produce.py"]], "figures": [["scripts/next.py"]]}
     )
-    monkeypatch.setattr(sys, "argv", ["reproduce_publication"])
-    if changed:
+    argv = ["reproduce_publication"]
+    if allow_differences:
+        argv.append("--allow-output-differences")
+    monkeypatch.setattr(sys, "argv", argv)
+    if changed and not allow_differences:
         with pytest.raises(SystemExit) as error:
             module.main()
         assert error.value.code == 1
@@ -236,3 +246,6 @@ def test_stage_comparison_stops_changed_science_before_next_stage(tmp_path, monk
         assert (root / "results/next-stage").exists()
     comparison = json.loads((module.RUN / "comparison.json").read_text())
     assert comparison["status"] == ("differs" if changed else "reproduced")
+    if allow_differences:
+        assert comparison["stages"]["analysis"]["status"] == "differs"
+        assert comparison["files"][0]["status"] == "exact"

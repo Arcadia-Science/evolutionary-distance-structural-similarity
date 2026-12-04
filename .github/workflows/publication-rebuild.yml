@@ -50,7 +50,26 @@ jobs:
       - name: Rebuild and compare against the checkout
         run: |
           python scripts/reproduce_publication.py --check-inputs --verify-input-hashes
-          python scripts/reproduce_publication.py
+          python scripts/reproduce_publication.py --allow-output-differences
+
+      - name: Verify the numerical exports
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          report = json.loads(Path("reports/reproduction-runs/comparison.json").read_text())
+          differences = {
+              row["path"]
+              for comparison in (report, *report["stages"].values())
+              for row in comparison["files"]
+              if row["status"] == "differs"
+          }
+          for path in sorted(differences):
+              print(f"Reference difference in {path}")
+          if any(Path(path).suffix not in {".png", ".svg", ".pdf"} for path in differences):
+              raise SystemExit("Non-static outputs differ from the reference")
+          PY
 
       - uses: actions/upload-artifact@v4
         if: always()

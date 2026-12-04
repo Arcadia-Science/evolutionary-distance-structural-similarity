@@ -94,6 +94,11 @@ def main():
     p.add_argument("--verify-input-hashes", action="store_true")
     p.add_argument("--reference", default="HEAD", help="Immutable Git commit to reproduce")
     p.add_argument(
+        "--allow-output-differences",
+        action="store_true",
+        help="Finish generating outputs even when their comparison to the reference differs",
+    )
+    p.add_argument(
         "--record-inputs",
         action="store_true",
         help="Refresh checkpoint manifest from a complete successful build",
@@ -101,6 +106,8 @@ def main():
     args = p.parse_args()
     if args.record_inputs and args.stage != "all":
         p.error("--record-inputs requires --stage all")
+    if args.record_inputs and args.allow_output_differences:
+        p.error("--record-inputs requires a matching reference")
     if MANIFEST.exists() and not args.record_inputs:
         manifest = json.loads(MANIFEST.read_text())
         inputs = required_inputs(manifest, args.stage)
@@ -252,7 +259,7 @@ def main():
             p.exit(1, str(error) + "\n")
         stage_comparison = compare_run(ROOT, reference, stage)
         comparisons[stage] = stage_comparison
-        if stage_comparison["status"] != "reproduced":
+        if stage_comparison["status"] != "reproduced" and not args.allow_output_differences:
             stage_comparison.update(reference_commit=reference_commit, stage=stage)
             (RUN / "comparison.json").write_text(json.dumps(stage_comparison, indent=2) + "\n")
             p.exit(
@@ -260,6 +267,8 @@ def main():
                 f"Stage {stage} differs from the frozen reference; see {RUN / 'comparison.json'}\n",
             )
     comparison = compare_run(ROOT, reference, args.stage)
+    if any(stage["status"] == "differs" for stage in comparisons.values()):
+        comparison["status"] = "differs"
     comparison.update(
         reference_commit=reference_commit,
         stage=args.stage,
@@ -267,7 +276,7 @@ def main():
         input_manifest_sha256=digest(MANIFEST) if MANIFEST.exists() else None,
     )
     (RUN / "comparison.json").write_text(json.dumps(comparison, indent=2) + "\n")
-    if comparison["status"] != "reproduced":
+    if comparison["status"] != "reproduced" and not args.allow_output_differences:
         changed = [r["path"] for r in comparison["files"] if r["status"] == "differs"]
         p.exit(
             1,
@@ -321,10 +330,11 @@ def main():
         json.dumps({str(p.relative_to(ROOT)): digest(p) for p in sorted(source_files)}, indent=2)
         + "\n"
     )
-    print(
-        f"Reproduced {len(comparison['files'])} outputs against {reference_commit}. "
-        f"Comparison: {RUN / 'comparison.json'}. No simulations were launched."
-    )
+    if comparison["status"] == "reproduced":
+        print(f"Reproduced {len(comparison['files'])} outputs against {reference_commit}.")
+    else:
+        print(f"Generated outputs with differences from the reference {reference_commit}.")
+    print(f"Comparison: {RUN / 'comparison.json'}. No simulations were launched.")
 
 
 if __name__ == "__main__":

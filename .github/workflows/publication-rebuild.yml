@@ -56,6 +56,7 @@ jobs:
         run: |
           python - <<'PY'
           import json
+          import shutil
           from pathlib import Path
 
           report = json.loads(Path("reports/reproduction-runs/comparison.json").read_text())
@@ -65,9 +66,15 @@ jobs:
               for row in comparison["files"]
               if row["status"] == "differs"
           }
+          static_formats = {".png", ".svg", ".pdf"}
+          artifact_directory = Path("reports/reproduction-runs/figure-differences")
           for path in sorted(differences):
               print(f"Reference difference in {path}")
-          if any(Path(path).suffix not in {".png", ".svg", ".pdf"} for path in differences):
+              if Path(path).suffix in static_formats:
+                  candidate = Path("reports/publication-assets") / path
+                  artifact_directory.mkdir(exist_ok=True)
+                  shutil.copyfile(candidate, artifact_directory / candidate.name)
+          if any(Path(path).suffix not in static_formats for path in differences):
               raise SystemExit("Non-static outputs differ from the reference")
           PY
 
@@ -80,4 +87,5 @@ jobs:
             reports/reproduction-runs/comparison.json
             reports/reproduction-runs/commands.json
             reports/reproduction-runs/*.log
+            reports/reproduction-runs/figure-differences/
           if-no-files-found: ignore

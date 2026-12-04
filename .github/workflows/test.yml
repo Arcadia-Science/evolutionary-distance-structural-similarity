@@ -41,4 +41,26 @@ jobs:
       - name: Verify the locked Linux MMseqs2 build
         run: |
           python scripts/install_external_tools.py
-          python scripts/focal_family_grouping.py --smoke --jobs 2
+          python scripts/run_focal_family_study.py --smoke --jobs 2
+
+      - name: Compare focal-family smoke groups with the published groups
+        run: |
+          python - <<'PY'
+          import pandas as pd
+
+          keys = ["cell", "replicate", "group_id"]
+          columns = keys + ["proteins", "within_group_pairs"]
+          expected = pd.read_csv(
+              "reports/publication-assets/tables/focal-family-groups.csv",
+              usecols=columns,
+          ).query("replicate == 0")
+          actual = pd.read_csv(
+              "results/focal_family_smoke/focal_family_partitions/groups.csv",
+              usecols=columns,
+          )
+          pd.testing.assert_frame_equal(
+              actual.sort_values(keys).reset_index(drop=True),
+              expected.sort_values(keys).reset_index(drop=True),
+          )
+          print(f"All {len(actual)} groups match the reference across {actual.cell.nunique()} families.")
+          PY

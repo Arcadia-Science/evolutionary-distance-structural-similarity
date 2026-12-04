@@ -7,7 +7,7 @@ curves. The PPK1 analysis compares sampled proteins with a fitted full-cohort cu
 Both are conditional benchmarks. The empirical curve is an observed reference, and
 the simulated individual-family parameter intervals under-cover the known values.
 
-## Install and test
+## Install and test for development
 
 Use Python 3.12 or later.
 
@@ -20,10 +20,14 @@ ruff format --check .
 
 ## Reproduce the study
 
+The original publication assets were built with Python 3.13.2 on Intel macOS
+15.5. Checkpoint rebuilds use the pinned analysis dependencies and require no
+external sequence or structure search tools.
+
 | Goal | Inputs and instructions |
 | --- | --- |
-| Rebuild the simulation analysis | Restore the [simulation checkpoints](docs/publication-reproduction.md#data-bundle), then run `python scripts/reproduce_publication.py --stage analysis`. |
-| Rebuild all figures and numerical exports | Restore the simulation checkpoints and the [PPK1 figure supplement](docs/publication-reproduction.md#ppk1-figure-supplement), then follow the [full rebuild instructions](docs/publication-reproduction.md). |
+| Rebuild the simulation analysis | Follow the [pinned analysis setup](docs/publication-reproduction.md#setup-and-saved-data), then restore the [simulation checkpoints](docs/publication-reproduction.md#data-bundle) and run the analysis stage. |
+| Rebuild all figures and numerical exports | Follow the [pinned analysis setup](docs/publication-reproduction.md#setup-and-saved-data), then restore the [simulation checkpoints](docs/publication-reproduction.md#data-bundle) and the [PPK1 figure supplement](docs/publication-reproduction.md#ppk1-figure-supplement) and run the full build. |
 | Run the full PPK1 analysis from source | The [input manifest](docs/evidence/ppk1/input-manifest.json) lists files and checksums from [Zenodo record 8378182](https://zenodo.org/records/8378182) and the [pinned public Arcadia-Science/2023-polyphosphate revision](https://github.com/Arcadia-Science/2023-polyphosphate/tree/48e1d904adb0190b766bc2e7e5f2390143749c38). Follow the [PPK1 scoring workflow](docs/ppk1-empirical-example.md#rebuild-from-source-data). |
 
 Browse the [publication figures and tables](reports/publication-assets/) directly in

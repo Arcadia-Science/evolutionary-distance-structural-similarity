@@ -55,7 +55,11 @@ def required_outputs(root, stage):
 
 
 def require_generated(root, stage, written):
-    missing = sorted(required_outputs(root, stage) - written)
+    missing = sorted(
+        path
+        for path in required_outputs(root, stage)
+        if path not in written or not (root / path).is_file()
+    )
     if missing:
         raise ValueError(
             f"Stage {stage} did not generate required outputs (old files do not count):\n"

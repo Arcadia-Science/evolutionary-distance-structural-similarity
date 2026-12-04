@@ -22,12 +22,38 @@ reference accession A0A369XMZ4. The new analysis compares every unique nonself p
 (1,152,921 pairs); it is not a reference-protein analysis. Distances sum branch
 lengths connecting each pair in the original tree. No new tree is inferred.
 
-Use the recorded Python environment and the [locked MMseqs2 installation](external-tools.md).
-The structure pilot additionally uses Foldseek 10.941cd33. Full scoring uses
-standalone TM-align version 20220412. Pass the path to the executable with `--tmalign`. Pilot and scoring provenance
-record binary hashes and commands; a matching version label alone is not a checksum.
+Use the recorded Python environment and the
+[locked MMseqs2 installation](external-tools.md). If you already have a compatible
+MMseqs2 build, pass its path to preflight with `--mmseqs /path/to/mmseqs`. Preflight
+records the executable's hash and the command it used.
 
-The recorded executable SHA-256 values are:
+## Install the structure tools
+
+Use Foldseek 10.941cd33 for the structure pilot and standalone TM-align
+20220412 for the pilot cross-check and full scoring. Install them in a separate
+Conda prefix from the repository root while keeping your analysis Python
+environment active.
+
+```sh
+conda create --prefix "$PWD/.tools/ppk1-structure" --override-channels \
+  -c conda-forge -c bioconda "foldseek=10.941cd33" "tmalign=20220227"
+FOLDSEEK="$PWD/.tools/ppk1-structure/bin/foldseek"
+TMALIGN="$PWD/.tools/ppk1-structure/bin/TMalign"
+"$FOLDSEEK" version
+"$TMALIGN" -h
+shasum -a 256 "$FOLDSEEK" "$TMALIGN"
+```
+
+The Bioconda package labeled `tmalign=20220227` reports `20220412` in
+the executable's help. The recorded Intel macOS package builds are
+`foldseek=10.941cd33=h0b28073_1` and `tmalign=20220227=h5fa12a8_0`.
+Other platform builds have their own executable hashes. Keep the hash and version
+reported by your run, and use the pilot to check scores before full scoring.
+Upstream sources are available from the
+[Foldseek release](https://github.com/steineggerlab/foldseek/releases/tag/10-941cd33)
+and the [TM-align download page](https://zhanggroup.org/TM-align/).
+
+The recorded Intel macOS executable SHA-256 values are below.
 
 | Tool | SHA-256 |
 | --- | --- |
@@ -40,14 +66,17 @@ its download URL, size and upstream MD5 are in the input manifest.
 
 ## Rebuild from source data
 
-From the repository root, after downloading the manifested source files:
+Follow the [input download instructions](#inputs-and-dependencies) and
+[install the structure tools](#install-the-structure-tools) first. Run these
+commands from the repository root in the shell where you set `FOLDSEEK` and
+`TMALIGN` to the executable paths.
 
 ```sh
 python scripts/audit_ppk1_inputs.py
 python scripts/ppk1_all_pairs_preflight.py
 python scripts/fetch_ppk1_structures.py
-python scripts/ppk1_structure_pilot.py --foldseek /path/to/foldseek --tmalign /path/to/TMalign
-python scripts/ppk1_all_pairs_scores.py --tmalign /path/to/TMalign --workers 6
+python scripts/ppk1_structure_pilot.py --foldseek "$FOLDSEEK" --tmalign "$TMALIGN"
+python scripts/ppk1_all_pairs_scores.py --tmalign "$TMALIGN" --workers 6
 ```
 
 Input verification writes its audit under `reports/reproduction-runs/` by default;

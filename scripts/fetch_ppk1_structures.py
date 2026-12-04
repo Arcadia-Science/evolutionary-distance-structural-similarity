@@ -10,7 +10,6 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-URL = "https://zenodo.org/api/files/0313ae5f-9876-4683-bace-1e419e2cb91d/ppk1_structures.tar.gz"
 
 
 def digest(path, algorithm="md5"):
@@ -80,7 +79,7 @@ def main():
                     f"{lo}-{hi}",
                     "--dump-header",
                     str(header),
-                    URL,
+                    entry["links"]["self"],
                     "-o",
                     str(dest),
                 ],

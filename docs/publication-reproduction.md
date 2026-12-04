@@ -71,6 +71,12 @@ of compression, object ordering and document timestamps. Interactive numerical
 payloads use the same float tolerance. Any remaining difference fails the run.
 The per-file results are in `reports/reproduction-runs/comparison.json`.
 
+To generate all requested outputs on another platform and inspect the
+differences, pass `--allow-output-differences`. The same comparisons run and
+mismatches still appear as `differs` in the report. The option allows a run to
+finish after a comparison mismatch. Missing inputs or outputs, failed
+generators and failed validation still stop the run.
+
 If a run reports `differs`, check the reported stage, reference commit and
 file entries. First confirm your inputs with `--check-inputs --verify-input-hashes`
 for the same stage and compare `reports/reproduction-runs/environment.json` with
@@ -78,8 +84,7 @@ the recorded build environment. Different library builds or rendering backends
 can change numerical values or figure pixels. Inspect the reported CSV fields
 and values, and compare a changed figure with its numerical exports when
 available. Changed identifiers, counts, missing values or missing outputs
-warrant investigation. The run exits at the first mismatching stage, so later
-stages may still need to be checked.
+warrant investigation. A strict run exits at the first mismatching stage.
 
 Export writes `reports/reproduction-runs/candidate-manifest.json`; it does not replace
 the published reference manifest. After intentionally changing publication outputs

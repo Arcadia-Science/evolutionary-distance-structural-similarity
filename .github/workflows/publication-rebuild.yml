@@ -1,0 +1,64 @@
+name: publication rebuild
+
+on:
+  workflow_dispatch:
+  pull_request:
+    # Run the full checkpoint download for setup changes and on demand.
+    paths:
+      - .github/workflows/publication-rebuild.yml
+      - docs/publication-reproduction.md
+      - publication/requirements-analysis.txt
+
+permissions:
+  contents: read
+
+jobs:
+  ubuntu-checkpoints:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: publication/requirements-analysis.txt
+
+      - name: Install pinned analysis dependencies
+        run: |
+          python -m pip install -r publication/requirements-analysis.txt
+          python -m pip install -e . --no-deps
+          python -m pip check
+
+      - name: Restore published checkpoints
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p reports/reproduction-runs
+          gh release download checkpoints-2026-10-15 \
+            --repo Arcadia-Science/evolutionary-distance-structural-similarity \
+            --pattern '*publication-checkpoints-*.tar.gz*' \
+            --dir reports/reproduction-runs
+          (cd reports/reproduction-runs && sha256sum -c ./*.tar.gz.sha256)
+          for bundle in reports/reproduction-runs/*publication-checkpoints-*.tar.gz; do
+            tar --exclude=publication/input-manifest.json -xzf "$bundle"
+          done
+
+      - name: Rebuild and compare against the checkout
+        run: |
+          python scripts/reproduce_publication.py --check-inputs --verify-input-hashes
+          python scripts/reproduce_publication.py
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ubuntu-publication-rebuild
+          path: |
+            reports/reproduction-runs/environment.json
+            reports/reproduction-runs/comparison.json
+            reports/reproduction-runs/commands.json
+            reports/reproduction-runs/*.log
+          if-no-files-found: ignore

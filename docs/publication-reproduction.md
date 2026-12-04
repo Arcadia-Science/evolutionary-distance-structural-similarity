@@ -13,9 +13,9 @@ written directly to `reports/publication-assets/figures/INTROFIG.{png,svg,pdf}`.
 
 ## Setup and saved data
 
-The original figure build used Python 3.13.2 on Intel macOS, as recorded in
+The original figure build used Python 3.13.2 on Intel macOS 15.5, as recorded in
 [`build-environment.json`](../publication/build-environment.json). From the root
-of a Git clone, create and activate a fresh environment. Install the analysis
+of a Git clone, create and activate a fresh Python 3.13 environment. Install the analysis
 dependency snapshot and the project with the commands below.
 
 ```sh
@@ -71,6 +71,16 @@ of compression, object ordering and document timestamps. Interactive numerical
 payloads use the same float tolerance. Any remaining difference fails the run.
 The per-file results are in `reports/reproduction-runs/comparison.json`.
 
+If a run reports `differs`, check the reported stage, reference commit and
+file entries. First confirm your inputs with `--check-inputs --verify-input-hashes`
+for the same stage and compare `reports/reproduction-runs/environment.json` with
+the recorded build environment. Different library builds or rendering backends
+can change numerical values or figure pixels. Inspect the reported CSV fields
+and values, and compare a changed figure with its numerical exports when
+available. Changed identifiers, counts, missing values or missing outputs
+warrant investigation. The run exits at the first mismatching stage, so later
+stages may still need to be checked.
+
 Export writes `reports/reproduction-runs/candidate-manifest.json`; it does not replace
 the published reference manifest. After intentionally changing publication outputs
 and reviewing the differences, `python scripts/export_analysis_assets.py --update-reference`
@@ -103,10 +113,14 @@ See the [figure catalog](../publication/catalog.json) for every plot generator.
 ## Data bundle
 
 Download the [simulation checkpoints](https://github.com/Arcadia-Science/evolutionary-distance-structural-similarity/releases/tag/checkpoints-2026-10-15)
-from GitHub Releases. The 229 MB archive contains 2,744 simulation checkpoint
-files and their historical input manifest. Access follows repository visibility.
+from the public GitHub release. Its archives and checksums are available without
+signing in. The 229 MB archive contains 2,744 simulation checkpoint files and
+their historical input manifest.
 
-From the repository root, using the GitHub CLI:
+Download the archive and its `.sha256` file from the release page to
+`reports/reproduction-runs/`. If you're already signed in to the GitHub CLI,
+the first two commands below fetch both files. Run the checksum, extraction
+and rebuild commands from the repository root after either download method.
 
 ```bash
 mkdir -p reports/reproduction-runs
@@ -135,8 +149,10 @@ Its checksum is recorded in [`ppk1-data-bundle.json`](../publication/ppk1-data-b
 The [PPK1 source-data workflow](ppk1-empirical-example.md#rebuild-from-source-data)
 documents scoring and empirical fitting.
 
-From the repository root, download and verify the supplement, restore its files,
-and run the full build.
+Download the supplement and its `.sha256` file from the release page to
+`reports/reproduction-runs/`, or use the first two commands below with an
+authenticated GitHub CLI. From the repository root, verify the supplement,
+restore its files, and run the full build.
 
 ```sh
 mkdir -p reports/reproduction-runs

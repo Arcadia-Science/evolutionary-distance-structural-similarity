@@ -14,10 +14,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():
-    subprocess.run(
-        [sys.executable, str(ROOT / "scripts/install_external_tools.py"), "--check"],
-        check=True,
-        capture_output=True,
+    tool = json.loads(
+        subprocess.check_output(
+            [sys.executable, str(ROOT / "scripts/install_external_tools.py"), "--check"]
+        )
     )
     dest = ROOT / "results/mmseqs_install_check"
     dest.mkdir(parents=True, exist_ok=True)
@@ -28,7 +28,7 @@ def main():
     output = dest / "hits.tsv"
     with tempfile.TemporaryDirectory(prefix="search-", dir=dest) as scratch:
         command = [
-            str(ROOT / ".tools/mmseqs/bin/mmseqs"),
+            str(ROOT / tool["binary_path"]),
             "easy-search",
             str(fasta),
             str(fasta),
@@ -63,7 +63,7 @@ def main():
         status="passed",
         purpose="binary execution and output semantics only",
         command=command,
-        tool=json.loads((ROOT / "external-tools.lock.json").read_text())["mmseqs2"],
+        tool=tool,
         input_sha256=hashlib.sha256(fasta.read_bytes()).hexdigest(),
         output_sha256=hashlib.sha256(output.read_bytes()).hexdigest(),
         python=sys.version,

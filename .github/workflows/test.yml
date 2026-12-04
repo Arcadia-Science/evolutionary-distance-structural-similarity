@@ -23,9 +23,8 @@ jobs:
           pip install -r publication/requirements-analysis.txt
           pip install -e ".[dev]"
 
-      # The MVP simulates natively, so CI needs no external binary. Historical exact
-      # replay is platform/build-specific; run the reproducibility-marked fixture in
-      # the artifact-locked environment documented in docs/numerical-reproducibility.md.
+      # Run the historical replay fixture in the artifact-locked environment
+      # documented in docs/numerical-reproducibility.md.
       # The default gate still checks same-session statistical determinism.
       - name: Unit tests
         run: pytest -q -m "not slow and not reproducibility"
@@ -38,3 +37,30 @@ jobs:
 
       - name: Validate committed publication assets
         run: python scripts/validate_publication.py
+
+      - name: Verify the locked Linux MMseqs2 build
+        run: |
+          python scripts/install_external_tools.py
+          python scripts/run_focal_family_study.py --smoke --jobs 2
+
+      - name: Compare focal-family smoke groups with the published groups
+        run: |
+          python - <<'PY'
+          import pandas as pd
+
+          keys = ["cell", "replicate", "group_id"]
+          columns = keys + ["proteins", "within_group_pairs"]
+          expected = pd.read_csv(
+              "reports/publication-assets/tables/focal-family-groups.csv",
+              usecols=columns,
+          ).query("replicate == 0")
+          actual = pd.read_csv(
+              "results/focal_family_smoke/focal_family_partitions/groups.csv",
+              usecols=columns,
+          )
+          pd.testing.assert_frame_equal(
+              actual.sort_values(keys).reset_index(drop=True),
+              expected.sort_values(keys).reset_index(drop=True),
+          )
+          print(f"All {len(actual)} groups match the reference across {actual.cell.nunique()} families.")
+          PY

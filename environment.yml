@@ -5,16 +5,12 @@
 # MMseqs2 is deliberately not an unpinned Conda dependency: this benchmark uses
 # a verified upstream commit build rather than an interchangeable package release.
 name: twilight-zone-explorer
-channels: [conda-forge, bioconda]
+channels: [conda-forge]
 dependencies:
   - python=3.12
   # Development stream pin, not the historical publication fit-build lock.
   # Exact historical replay additionally needs the artifact/BLAS identity in
   # publication/conda-replay-osx-64.lock; see docs/numerical-reproducibility.md.
   - numpy=2.1.3
-  # OPTIONAL: only needed for Phase 3 (indels / independent cross-check of the native
-  # simulator) and for diagnostic.tree_characteristics model-fitting on real data.
-  # The MVP simulates natively via substitution.simulate_columns and needs no binary.
-  - iqtree=2.3.*
   - pip
   - pip: ["-e .[dev]"]

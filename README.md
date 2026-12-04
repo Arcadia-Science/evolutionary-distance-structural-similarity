@@ -36,8 +36,9 @@ provides both bundles and their checksums.
 
 The [simulation methods](docs/simulation-methods.md) explain the tree and sequence
 models, structural curves, estimators and recovery criteria. For new focal-family
-simulations and searches, follow the [focal-family protocol](docs/focal-family-grouping.md)
-and [MMseqs2 setup](docs/external-tools.md). Exact historical fit replay also requires
+simulations and searches on macOS or x86-64 Linux with SSE4.1, follow the
+[focal-family protocol](docs/focal-family-grouping.md) and the
+[MMseqs2 setup](docs/external-tools.md). Exact historical fit replay also requires
 the [numerical-build lock](docs/numerical-reproducibility.md). See the
 [documentation index](docs/README.md) for the remaining protocols and provenance.
 

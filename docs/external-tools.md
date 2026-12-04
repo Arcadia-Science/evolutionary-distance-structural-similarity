@@ -8,9 +8,9 @@ sequence simulation and reanalysis of existing results do not require it.
 The tracked [external-tools.lock.json](../external-tools.lock.json) pins:
 
 - MMseqs2 version/commit: `d401e78c2d18a822cdb1527d7464a043f6035a15`.
-- The version-specific upstream macOS universal archive, not a moving latest URL.
-- SHA-256 checksums of both archive and executable.
-- Supported operating system and architectures: macOS, Intel and Apple Silicon.
+- Version-specific upstream archives for macOS (Intel and Apple Silicon) and
+  x86-64 Linux with SSE4.1.
+- SHA-256 checksums of each archive and executable.
 
 After creating and activating the Python environment in
 [environment.yml](../environment.yml), run from the repository root:
@@ -23,16 +23,17 @@ export PATH="$PWD/.tools/mmseqs/bin:$PATH"
 mmseqs version
 ```
 
-The installer downloads only when the binary and cached archive are absent, rejects
+The installer selects the archive for the current platform. It downloads only
+when the binary and cached archive are absent, rejects
 checksum/version mismatches, and extracts with Python's safe data filter. It writes
 `.tools/installed.json`. Binaries and archives are ignored by Git; the lock and
 installer are tracked. Supplying the matching cached archive permits offline
 installation. No system packages or shell startup files are modified.
 
-The Conda YAML references this extra setup step instead of silently installing a
-different Conda build. A different operating system needs its own verified archive
-and checksum entry before claiming reproduction. Version pins do not guarantee
-byte-identical numerical results across operating systems or architectures.
+The Conda YAML references this extra setup step. Use a separate checkout or
+`.tools/` directory when switching platforms, since the executable path is
+shared. Exact historical fits require the
+[Intel macOS numerical lock](numerical-reproducibility.md).
 
 ## Verify the installation
 
@@ -42,8 +43,9 @@ it checks recovery of the identical pair, numeric identity/coverage of 1, and no
 cross-hit to that negative fixture at the declared settings.
 
 The smoke test stores its input, output, log and `verification.json` under
-`results/mmseqs_install_check/`. The JSON records the exact command, tool lock,
-input/output hashes, platform, Python version and relevant package versions.
+`results/mmseqs_install_check/`. The JSON records the exact command, selected
+artifact, lock and input/output hashes, platform, Python version and relevant
+package versions.
 This is an installation/output-format check, not evidence of biological specificity.
 
 ## Benchmark contract
@@ -77,3 +79,6 @@ Per-search statuses preserve commands, input/output hashes, exit codes and runti
 
 Upstream reference: [MMseqs2 installation and search documentation](https://github.com/soedinglab/MMseqs2).
 The installed executable's help is the version-specific reference for its flags.
+
+For an independent IQ-TREE comparison, install `iqtree=2.3.*` separately from
+Bioconda. The workflows here use the native simulator.

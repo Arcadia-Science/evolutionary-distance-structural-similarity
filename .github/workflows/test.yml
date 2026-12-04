@@ -23,9 +23,8 @@ jobs:
           pip install -r publication/requirements-analysis.txt
           pip install -e ".[dev]"
 
-      # The MVP simulates natively, so CI needs no external binary. Historical exact
-      # replay is platform/build-specific; run the reproducibility-marked fixture in
-      # the artifact-locked environment documented in docs/numerical-reproducibility.md.
+      # Run the historical replay fixture in the artifact-locked environment
+      # documented in docs/numerical-reproducibility.md.
       # The default gate still checks same-session statistical determinism.
       - name: Unit tests
         run: pytest -q -m "not slow and not reproducibility"
@@ -38,3 +37,8 @@ jobs:
 
       - name: Validate committed publication assets
         run: python scripts/validate_publication.py
+
+      - name: Verify the locked Linux MMseqs2 build
+        run: |
+          python scripts/install_external_tools.py
+          python scripts/focal_family_grouping.py --smoke --jobs 2

@@ -151,6 +151,7 @@ def main():
             anchor_namespace=namespace(cfg) + ":anchor",
             sources={str(p.relative_to(ROOT)): digest(p) for p in files},
             external_tool=json.loads((ROOT / "external-tools.lock.json").read_text()),
+            external_tool_binary_sha256=digest(ROOT / ".tools/mmseqs/bin/mmseqs"),
             python=sys.version,
             platform=platform.platform(),
             packages={p: version(p) for p in ["numpy", "scipy", "pandas", "pyarrow", "pydantic"]},
